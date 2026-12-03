@@ -2,7 +2,7 @@
   <source media="(prefers-color-scheme: dark) and (max-width: 700px)" srcset="docs/figures/hero-zh-small-dark.webp">
   <source media="(max-width: 700px)" srcset="docs/figures/hero-zh-small.webp">
   <source media="(prefers-color-scheme: dark)" srcset="docs/figures/hero-zh-dark.webp">
-  <img src="docs/figures/hero-zh.webp" width="100%" alt="OpenFate 西洋占星引擎 v0.2.0。10 個天體、整宮制與等宮制、111 萬張星盤庫。">
+  <img src="docs/figures/hero-zh.webp" width="100%" alt="OpenFate 西洋占星引擎 v0.3.0。10 個天體、整宮制與等宮制、111 萬張星盤庫。">
 </picture>
 
 <p align="center">
@@ -13,7 +13,7 @@
   <a href="https://openfate-ai.github.io/astrology-engine/"><img alt="Online reader" src="https://img.shields.io/badge/reader-online-eaeaea?style=flat-square&labelColor=0e0e0d"></a>
 </p>
 
-<p align="center"><a href="https://openfate-ai.github.io/astrology-engine/#date=2024-04-09&hour=2&chapter=aspect"><strong>線上讀盤</strong></a>　·　<a href="docs/aspects.md">五種相位讀盤課</a>　·　<a href="https://github.com/openfate-ai/astrology-engine/releases/tag/corpus-v1.0.0">下載星盤庫</a>　·　<a href="#developer">開發手冊</a>　·　<a href="README.zh-Hans.md">简体中文</a>　·　<a href="README.en.md">English</a></p>
+<p align="center"><a href="https://openfate-ai.github.io/astrology-engine/#date=2024-04-09&hour=2&chapter=aspect"><strong>線上讀盤</strong></a>　·　<a href="docs/aspects.md">五種相位讀盤課</a>　·　<a href="https://github.com/openfate-ai/astrology-engine/releases/tag/corpus-v1.0.0">下載星盤庫</a>　·　<a href="#pattern-atlas">36 種占星圖形</a>　·　<a href="#developer">開發手冊</a>　·　<a href="README.zh-Hans.md">简体中文</a>　·　<a href="README.en.md">English</a></p>
 
 <p align="center"><em>星曆來源、宮制與判讀規則全部公開：可以查證，可以改寫，也可以重算整個星盤庫。</em></p>
 
@@ -47,6 +47,16 @@
 兩種算法使用同一組行星位置，改動的是宮頭。這個時刻取自日食日，範例計算地心日月夾角；台北座標用來求上升與宮位。[星盤原始資料](examples/eclipse.json) · [十二宮頭與逐星對照](examples/houses.json) · [計算方法](docs/method.md)
 
 </details>
+
+<a id="pattern-atlas"></a>
+
+## 36 種占星圖形
+
+26 種相位圖形、3 種群星條件、7 種全盤分布，都能在 111 萬筆星盤裡查。風箏從一個大三角開始，還要找到第四顆行星。打開成例，可以看六條邊各差幾度，再換對照盤，找出先超過容許度的那條邊。
+
+[打開圖鑑](https://openfate-ai.github.io/astrology-engine/atlas/) · [下載年度判格索引](https://github.com/openfate-ai/astrology-engine/releases/tag/patterns-v1.0.0) · [重算全庫](atlas/)
+
+**全庫只找到 9 筆五芒星。** 1909 年 4 月 8 日 18:30，月亮、火星、金星、冥王星、木星的十條邊都在 2° 內。往前一小時，月亮到金星變成 146.400°，與 144° 相差 2.400°。其餘九條仍過關。[18:30 成例](https://openfate-ai.github.io/astrology-engine/atlas/#rule=pentagram&id=1909-04-08T18%3A30%3A00%2B08%3A00) · [17:30 對照](https://openfate-ai.github.io/astrology-engine/atlas/#rule=pentagram&id=1909-04-08T17%3A30%3A00%2B08%3A00)
 
 <a id="contents"></a>
 
@@ -102,8 +112,8 @@
 已有 Node.js 20 或更新版本，可以把 SDK 裝進自己的專案。
 
 ```sh
-curl -fLO https://github.com/openfate-ai/astrology-engine/releases/download/v0.2.0/openfate-astrology-engine-0.2.0.tgz
-npm install ./openfate-astrology-engine-0.2.0.tgz
+curl -fLO https://github.com/openfate-ai/astrology-engine/releases/download/v0.3.0/openfate-astrology-engine-0.3.0.tgz
+npm install ./openfate-astrology-engine-0.3.0.tgz
 ```
 
 在專案根目錄執行以下 JavaScript。安裝獨立套件後，把 `require('.')` 換成 `require('@openfate/astrology-engine')`。
@@ -152,6 +162,7 @@ npm run example
 
 | 日期 | 版本 | 內容 |
 | :-- | :-- | :-- |
+| 2026‑12‑03 | SDK v0.3.0 | 36 種占星圖形 · [Atlas](https://openfate-ai.github.io/astrology-engine/atlas/) |
 | 2026‑12‑03 | SDK v0.2.0 | 13 章繁中解讀，每章附規則分支與盤面引用；按星盤庫 ID 重現已發布章節；線上閱讀器 |
 | 2026‑12‑03 | 星盤庫 v1.0.0 | 1900–2026 年 1,111,872 張盤、14,454,336 章，按年分 127 份 |
 | 2026‑12‑03 | SDK v0.1.0 | 第一版：10 個天體、5 類相位、上升與天頂、整宮制與等宮制，2024 年 4,392 筆索引 |

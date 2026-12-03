@@ -1,0 +1,2185 @@
+{
+  "edition": "patterns-v1.0.0",
+  "engine": "astrology-engine",
+  "from": "1900-01-31",
+  "through": "2026-12-03",
+  "settings": {
+    "offset": "+08:00",
+    "latitude": 25.033,
+    "longitude": 121.5654,
+    "houseSystem": "whole-sign",
+    "orb": 6,
+    "hours": 24
+  },
+  "charts": 1111872,
+  "license": "CC BY 4.0",
+  "rules": [
+    {
+      "id": "grand-trine",
+      "name": "大三角",
+      "english": "Grand Trine",
+      "group": "相位圖形",
+      "reading": "三顆行星兩兩相距約 120°。點開三條邊，可以看到哪一條最接近正三分相。",
+      "source": "https://cafeastrology.com/articles/aspectpatterns.html",
+      "aliases": [],
+      "edges": [
+        [
+          0,
+          1,
+          120
+        ],
+        [
+          0,
+          2,
+          120
+        ],
+        [
+          1,
+          2,
+          120
+        ]
+      ],
+      "matched": 103543,
+      "miss": 1008329,
+      "pending": 0,
+      "examples": {
+        "matched": "1900-02-19T08:30:00+08:00",
+        "miss": "1900-01-31T00:30:00+08:00",
+        "pairedContrast": "1900-02-19T07:30:00+08:00"
+      }
+    },
+    {
+      "id": "t-square",
+      "name": "T 三角",
+      "english": "T-Square",
+      "group": "相位圖形",
+      "reading": "兩顆行星對分，同時與第三顆形成四分相。兩條 90° 的交點就是頂點。",
+      "source": "https://cafeastrology.com/articles/aspectpatterns.html",
+      "aliases": [],
+      "edges": [
+        [
+          0,
+          1,
+          90
+        ],
+        [
+          0,
+          2,
+          180
+        ],
+        [
+          1,
+          2,
+          90
+        ]
+      ],
+      "matched": 303449,
+      "miss": 808423,
+      "pending": 0,
+      "examples": {
+        "matched": "1900-01-31T00:30:00+08:00",
+        "miss": "1900-02-03T20:30:00+08:00",
+        "pairedContrast": "1900-02-03T20:30:00+08:00"
+      }
+    },
+    {
+      "id": "minor-grand-trine",
+      "name": "小三角",
+      "english": "Minor Grand Trine",
+      "group": "相位圖形",
+      "reading": "兩顆行星相距約 120°，第三顆分別與它們形成 60°。",
+      "source": "https://astrologicalpsychology.org/wp-content/uploads/2023/12/33ea1-figures_2.3.40-43_aspect_figures.pdf",
+      "aliases": [],
+      "edges": [
+        [
+          0,
+          1,
+          60
+        ],
+        [
+          0,
+          2,
+          120
+        ],
+        [
+          1,
+          2,
+          60
+        ]
+      ],
+      "matched": 433227,
+      "miss": 678645,
+      "pending": 0,
+      "examples": {
+        "matched": "1900-02-03T22:30:00+08:00",
+        "miss": "1900-01-31T00:30:00+08:00",
+        "pairedContrast": "1900-02-03T21:30:00+08:00"
+      }
+    },
+    {
+      "id": "wedge",
+      "name": "調停三角",
+      "english": "Wedge",
+      "group": "相位圖形",
+      "reading": "先找到對分的兩端，第三顆行星要對其中一端成 60°、對另一端成 120°。",
+      "source": "https://astrologicalpsychology.org/wp-content/uploads/2023/12/33ea1-figures_2.3.40-43_aspect_figures.pdf",
+      "aliases": [],
+      "edges": [
+        [
+          0,
+          1,
+          60
+        ],
+        [
+          0,
+          2,
+          180
+        ],
+        [
+          1,
+          2,
+          120
+        ]
+      ],
+      "matched": 537195,
+      "miss": 574677,
+      "pending": 0,
+      "examples": {
+        "matched": "1900-01-31T00:30:00+08:00",
+        "miss": "1900-02-15T21:30:00+08:00",
+        "pairedContrast": "1900-02-15T21:30:00+08:00"
+      }
+    },
+    {
+      "id": "grand-cross",
+      "name": "大十字",
+      "english": "Grand Cross",
+      "group": "相位圖形",
+      "reading": "四顆行星組成兩條對分軸與四條四分相。六條邊全部列入驗算。",
+      "source": "https://cafeastrology.com/articles/aspectpatterns.html",
+      "aliases": [],
+      "edges": [
+        [
+          0,
+          1,
+          90
+        ],
+        [
+          0,
+          2,
+          180
+        ],
+        [
+          1,
+          2,
+          90
+        ],
+        [
+          0,
+          3,
+          90
+        ],
+        [
+          1,
+          3,
+          180
+        ],
+        [
+          2,
+          3,
+          90
+        ]
+      ],
+      "matched": 12515,
+      "miss": 1099357,
+      "pending": 0,
+      "examples": {
+        "matched": "1900-03-15T07:30:00+08:00",
+        "miss": "1900-01-31T00:30:00+08:00",
+        "pairedContrast": "1900-03-15T06:30:00+08:00"
+      }
+    },
+    {
+      "id": "kite",
+      "name": "風箏",
+      "english": "Kite",
+      "group": "相位圖形",
+      "reading": "先找大三角，再找第四顆行星。它須對分其中一個頂點，並與另外兩個頂點各成 60°。",
+      "source": "https://cafeastrology.com/articles/aspectpatterns.html",
+      "aliases": [],
+      "edges": [
+        [
+          0,
+          1,
+          120
+        ],
+        [
+          0,
+          2,
+          180
+        ],
+        [
+          1,
+          2,
+          60
+        ],
+        [
+          0,
+          3,
+          120
+        ],
+        [
+          1,
+          3,
+          120
+        ],
+        [
+          2,
+          3,
+          60
+        ]
+      ],
+      "matched": 49059,
+      "miss": 1062813,
+      "pending": 0,
+      "examples": {
+        "matched": "1900-10-05T11:30:00+08:00",
+        "miss": "1900-01-31T00:30:00+08:00",
+        "pairedContrast": "1900-10-05T10:30:00+08:00"
+      }
+    },
+    {
+      "id": "mystic-rectangle",
+      "name": "神祕矩形",
+      "english": "Mystic Rectangle",
+      "group": "相位圖形",
+      "reading": "兩條對分軸構成對角線，四條外邊由兩個 60° 與兩個 120° 組成。",
+      "source": "https://cafeastrology.com/articles/aspectpatterns.html",
+      "aliases": [],
+      "edges": [
+        [
+          0,
+          1,
+          60
+        ],
+        [
+          0,
+          2,
+          180
+        ],
+        [
+          1,
+          2,
+          120
+        ],
+        [
+          0,
+          3,
+          120
+        ],
+        [
+          1,
+          3,
+          180
+        ],
+        [
+          2,
+          3,
+          60
+        ]
+      ],
+      "matched": 27457,
+      "miss": 1084415,
+      "pending": 0,
+      "examples": {
+        "matched": "1900-02-13T18:30:00+08:00",
+        "miss": "1900-01-31T00:30:00+08:00",
+        "pairedContrast": "1900-02-13T17:30:00+08:00"
+      }
+    },
+    {
+      "id": "cradle",
+      "name": "搖籃",
+      "english": "Cradle",
+      "group": "相位圖形",
+      "reading": "四顆行星沿半圈排開。外側兩端對分，中間有三條 60° 邊與兩條 120° 邊。",
+      "source": "https://cafeastrology.com/articles/aspectpatterns.html",
+      "aliases": [],
+      "edges": [
+        [
+          0,
+          1,
+          60
+        ],
+        [
+          0,
+          2,
+          120
+        ],
+        [
+          1,
+          2,
+          60
+        ],
+        [
+          0,
+          3,
+          180
+        ],
+        [
+          1,
+          3,
+          120
+        ],
+        [
+          2,
+          3,
+          60
+        ]
+      ],
+      "matched": 69597,
+      "miss": 1042275,
+      "pending": 0,
+      "examples": {
+        "matched": "1900-02-04T06:30:00+08:00",
+        "miss": "1900-01-31T00:30:00+08:00",
+        "pairedContrast": "1900-02-04T05:30:00+08:00"
+      }
+    },
+    {
+      "id": "grand-sextile",
+      "name": "大六分相",
+      "english": "Grand Sextile",
+      "group": "相位圖形",
+      "reading": "六顆行星形成六角形。逐一檢查六條 60°、六條 120° 及三條 180° 的連線。",
+      "source": "https://cafeastrology.com/articles/aspectpatterns.html",
+      "aliases": [],
+      "edges": [
+        [
+          0,
+          1,
+          60
+        ],
+        [
+          0,
+          2,
+          120
+        ],
+        [
+          1,
+          2,
+          60
+        ],
+        [
+          0,
+          3,
+          180
+        ],
+        [
+          1,
+          3,
+          120
+        ],
+        [
+          2,
+          3,
+          60
+        ],
+        [
+          0,
+          4,
+          120
+        ],
+        [
+          1,
+          4,
+          180
+        ],
+        [
+          2,
+          4,
+          120
+        ],
+        [
+          3,
+          4,
+          60
+        ],
+        [
+          0,
+          5,
+          60
+        ],
+        [
+          1,
+          5,
+          120
+        ],
+        [
+          2,
+          5,
+          180
+        ],
+        [
+          3,
+          5,
+          120
+        ],
+        [
+          4,
+          5,
+          60
+        ]
+      ],
+      "matched": 60,
+      "miss": 1111812,
+      "pending": 0,
+      "examples": {
+        "miss": "1900-01-31T00:30:00+08:00",
+        "matched": "1905-06-09T17:30:00+08:00",
+        "pairedContrast": "1905-06-09T16:30:00+08:00"
+      }
+    },
+    {
+      "id": "yod",
+      "name": "上帝之指",
+      "english": "Yod",
+      "group": "相位圖形",
+      "reading": "底邊是 60°，兩端各以 150° 接到同一顆頂點行星。",
+      "source": "https://cafeastrology.com/articles/aspectpatterns.html",
+      "aliases": [],
+      "edges": [
+        [
+          0,
+          1,
+          60
+        ],
+        [
+          0,
+          2,
+          150
+        ],
+        [
+          1,
+          2,
+          150
+        ]
+      ],
+      "matched": 67548,
+      "miss": 1044324,
+      "pending": 0,
+      "examples": {
+        "matched": "1900-04-17T20:30:00+08:00",
+        "miss": "1900-01-31T00:30:00+08:00",
+        "pairedContrast": "1900-04-17T19:30:00+08:00"
+      }
+    },
+    {
+      "id": "boomerang",
+      "name": "迴力鏢",
+      "english": "Boomerang Yod",
+      "group": "相位圖形",
+      "reading": "Yod 的頂點再對分第四顆行星。只查這四條定義邊，第四顆與底邊端點的角度另可自行比較。",
+      "source": "https://cafeastrology.com/articles/aspectpatterns.html",
+      "aliases": [],
+      "edges": [
+        [
+          0,
+          1,
+          60
+        ],
+        [
+          0,
+          2,
+          150
+        ],
+        [
+          1,
+          2,
+          150
+        ],
+        [
+          2,
+          3,
+          180
+        ]
+      ],
+      "matched": 19004,
+      "miss": 1092868,
+      "pending": 0,
+      "examples": {
+        "matched": "1900-05-04T00:30:00+08:00",
+        "miss": "1900-01-31T00:30:00+08:00",
+        "pairedContrast": "1900-05-03T23:30:00+08:00"
+      }
+    },
+    {
+      "id": "thors-hammer",
+      "name": "雷神之鎚",
+      "english": "Thor’s Hammer",
+      "group": "相位圖形",
+      "reading": "兩顆行星互成 90°，第三顆與兩端各成 135°。",
+      "source": "https://www.astro.com/astrowiki/en/Thor%27s_Hammer",
+      "aliases": [],
+      "edges": [
+        [
+          0,
+          1,
+          90
+        ],
+        [
+          0,
+          2,
+          135
+        ],
+        [
+          1,
+          2,
+          135
+        ]
+      ],
+      "matched": 51724,
+      "miss": 1060148,
+      "pending": 0,
+      "examples": {
+        "matched": "1900-02-14T01:30:00+08:00",
+        "miss": "1900-01-31T00:30:00+08:00",
+        "pairedContrast": "1900-02-14T00:30:00+08:00"
+      }
+    },
+    {
+      "id": "golden-yod",
+      "name": "黃金指向",
+      "english": "Golden Yod",
+      "group": "相位圖形",
+      "reading": "兩顆行星相距 72°，第三顆到兩端各為 144°。",
+      "source": null,
+      "aliases": [],
+      "edges": [
+        [
+          0,
+          1,
+          72
+        ],
+        [
+          0,
+          2,
+          144
+        ],
+        [
+          1,
+          2,
+          144
+        ]
+      ],
+      "matched": 41494,
+      "miss": 1070378,
+      "pending": 0,
+      "examples": {
+        "matched": "1900-02-11T15:30:00+08:00",
+        "miss": "1900-01-31T00:30:00+08:00",
+        "pairedContrast": "1900-02-11T14:30:00+08:00"
+      }
+    },
+    {
+      "id": "eye",
+      "name": "眼形三角",
+      "english": "Eye",
+      "group": "相位圖形",
+      "reading": "一條 60° 底邊與兩條 30° 短邊形成窄三角。",
+      "source": "https://astrologicalpsychology.org/wp-content/uploads/2023/12/33ea1-figures_2.3.40-43_aspect_figures.pdf",
+      "aliases": [],
+      "edges": [
+        [
+          0,
+          1,
+          30
+        ],
+        [
+          0,
+          2,
+          60
+        ],
+        [
+          1,
+          2,
+          30
+        ]
+      ],
+      "matched": 121190,
+      "miss": 990682,
+      "pending": 0,
+      "examples": {
+        "matched": "1900-03-05T01:30:00+08:00",
+        "miss": "1900-01-31T00:30:00+08:00",
+        "pairedContrast": "1900-03-05T00:30:00+08:00"
+      }
+    },
+    {
+      "id": "irritation-triangle",
+      "name": "刺激三角",
+      "english": "Irritation Triangle",
+      "group": "相位圖形",
+      "reading": "沿對分軸找第三顆行星，兩端與它形成 30°、150°。",
+      "source": "https://astrologicalpsychology.org/wp-content/uploads/2023/12/33ea1-figures_2.3.40-43_aspect_figures.pdf",
+      "aliases": [],
+      "edges": [
+        [
+          0,
+          1,
+          30
+        ],
+        [
+          0,
+          2,
+          180
+        ],
+        [
+          1,
+          2,
+          150
+        ]
+      ],
+      "matched": 126338,
+      "miss": 985534,
+      "pending": 0,
+      "examples": {
+        "matched": "1900-02-06T16:30:00+08:00",
+        "miss": "1900-01-31T00:30:00+08:00",
+        "pairedContrast": "1900-02-06T15:30:00+08:00"
+      }
+    },
+    {
+      "id": "small-learning",
+      "name": "小學習三角",
+      "english": "Small Learning Triangle",
+      "group": "相位圖形",
+      "reading": "三條邊各為 30°、60°、90°。本版只辨幾何，不區分行星行進方向。",
+      "source": "https://astrologicalpsychology.org/wp-content/uploads/2023/12/33ea1-figures_2.3.40-43_aspect_figures.pdf",
+      "aliases": [],
+      "edges": [
+        [
+          0,
+          1,
+          30
+        ],
+        [
+          0,
+          2,
+          90
+        ],
+        [
+          1,
+          2,
+          60
+        ]
+      ],
+      "matched": 383115,
+      "miss": 728757,
+      "pending": 0,
+      "examples": {
+        "matched": "1900-01-31T11:30:00+08:00",
+        "miss": "1900-01-31T00:30:00+08:00",
+        "pairedContrast": "1900-01-31T10:30:00+08:00"
+      }
+    },
+    {
+      "id": "medium-learning",
+      "name": "中學習三角（30° 式）",
+      "english": "Medium Learning Triangle",
+      "group": "相位圖形",
+      "reading": "三條邊各為 30°、90°、120°。兩條長邊之間夾著短短的 30°。",
+      "source": "https://astrologicalpsychology.org/wp-content/uploads/2023/12/33ea1-figures_2.3.40-43_aspect_figures.pdf",
+      "aliases": [],
+      "edges": [
+        [
+          0,
+          1,
+          30
+        ],
+        [
+          0,
+          2,
+          120
+        ],
+        [
+          1,
+          2,
+          90
+        ]
+      ],
+      "matched": 322136,
+      "miss": 789736,
+      "pending": 0,
+      "examples": {
+        "matched": "1900-01-31T11:30:00+08:00",
+        "miss": "1900-01-31T00:30:00+08:00",
+        "pairedContrast": "1900-01-31T10:30:00+08:00"
+      }
+    },
+    {
+      "id": "learning-60-90-150",
+      "name": "學習三角（60° 式）",
+      "english": "60–90–150 Learning Triangle",
+      "group": "相位圖形",
+      "reading": "這個三角由 60°、90°、150° 組成，與 30° 的一式分開辨認。",
+      "source": "https://astrologicalpsychology.org/wp-content/uploads/2023/12/33ea1-figures_2.3.40-43_aspect_figures.pdf",
+      "aliases": [],
+      "edges": [
+        [
+          0,
+          1,
+          60
+        ],
+        [
+          0,
+          2,
+          150
+        ],
+        [
+          1,
+          2,
+          90
+        ]
+      ],
+      "matched": 305288,
+      "miss": 806584,
+      "pending": 0,
+      "examples": {
+        "matched": "1900-02-06T04:30:00+08:00",
+        "miss": "1900-01-31T00:30:00+08:00",
+        "pairedContrast": "1900-02-06T03:30:00+08:00"
+      }
+    },
+    {
+      "id": "search-triangle",
+      "name": "尋索三角",
+      "english": "Search Triangle",
+      "group": "相位圖形",
+      "reading": "兩顆行星相距 30°，第三顆分別離它們 120° 和 150°。",
+      "source": "https://astrologicalpsychology.org/wp-content/uploads/2023/12/33ea1-figures_2.3.40-43_aspect_figures.pdf",
+      "aliases": [],
+      "edges": [
+        [
+          0,
+          1,
+          30
+        ],
+        [
+          0,
+          2,
+          150
+        ],
+        [
+          1,
+          2,
+          120
+        ]
+      ],
+      "matched": 122358,
+      "miss": 989514,
+      "pending": 0,
+      "examples": {
+        "matched": "1900-02-11T11:30:00+08:00",
+        "miss": "1900-01-31T00:30:00+08:00",
+        "pairedContrast": "1900-02-11T10:30:00+08:00"
+      }
+    },
+    {
+      "id": "trapeze",
+      "name": "梯形",
+      "english": "Trapeze",
+      "group": "相位圖形",
+      "reading": "四顆行星構成一條 60°、兩條 90°、一條 120° 與兩條 150°。",
+      "source": "https://astrologicalpsychology.org/wp-content/uploads/2023/12/33ea1-figures_2.3.40-43_aspect_figures.pdf",
+      "aliases": [],
+      "edges": [
+        [
+          0,
+          1,
+          120
+        ],
+        [
+          0,
+          2,
+          150
+        ],
+        [
+          1,
+          2,
+          90
+        ],
+        [
+          0,
+          3,
+          90
+        ],
+        [
+          1,
+          3,
+          150
+        ],
+        [
+          2,
+          3,
+          60
+        ]
+      ],
+      "matched": 9263,
+      "miss": 1102609,
+      "pending": 0,
+      "examples": {
+        "matched": "1900-04-10T19:30:00+08:00",
+        "miss": "1900-01-31T00:30:00+08:00",
+        "pairedContrast": "1900-04-10T18:30:00+08:00"
+      }
+    },
+    {
+      "id": "irritation-rectangle",
+      "name": "刺激矩形",
+      "english": "Irritation Rectangle",
+      "group": "相位圖形",
+      "reading": "兩條對分軸的端點彼此相隔約 30°，長邊為 150°。",
+      "source": "https://astrologicalpsychology.org/wp-content/uploads/2023/12/33ea1-figures_2.3.40-43_aspect_figures.pdf",
+      "aliases": [],
+      "edges": [
+        [
+          0,
+          1,
+          30
+        ],
+        [
+          0,
+          2,
+          180
+        ],
+        [
+          1,
+          2,
+          150
+        ],
+        [
+          0,
+          3,
+          150
+        ],
+        [
+          1,
+          3,
+          180
+        ],
+        [
+          2,
+          3,
+          30
+        ]
+      ],
+      "matched": 1703,
+      "miss": 1110169,
+      "pending": 0,
+      "examples": {
+        "matched": "1900-06-24T20:30:00+08:00",
+        "miss": "1900-01-31T00:30:00+08:00",
+        "pairedContrast": "1900-06-24T19:30:00+08:00"
+      }
+    },
+    {
+      "id": "striving",
+      "name": "奮進形",
+      "english": "Striving Figure",
+      "group": "相位圖形",
+      "reading": "一顆行星對分另一端的中央星，再以 150° 連到中央星兩側的行星。兩側及底邊也逐邊驗算。",
+      "source": "https://astrologicalpsychology.org/wp-content/uploads/2023/12/33ea1-figures_2.3.40-43_aspect_figures.pdf",
+      "aliases": [],
+      "edges": [
+        [
+          0,
+          1,
+          150
+        ],
+        [
+          0,
+          2,
+          180
+        ],
+        [
+          1,
+          2,
+          30
+        ],
+        [
+          0,
+          3,
+          150
+        ],
+        [
+          1,
+          3,
+          60
+        ],
+        [
+          2,
+          3,
+          30
+        ]
+      ],
+      "matched": 4504,
+      "miss": 1107368,
+      "pending": 0,
+      "examples": {
+        "matched": "1900-05-31T07:30:00+08:00",
+        "miss": "1900-01-31T00:30:00+08:00",
+        "pairedContrast": "1900-05-31T06:30:00+08:00"
+      }
+    },
+    {
+      "id": "double-ambivalence",
+      "name": "雙重調停形",
+      "english": "Double Ambivalence Figure",
+      "group": "相位圖形",
+      "reading": "以對分軸為中心，另外兩顆行星分別連成直角邊與三分、六分相邊。",
+      "source": "https://astrologicalpsychology.org/wp-content/uploads/2023/12/33ea1-figures_2.3.40-43_aspect_figures.pdf",
+      "aliases": [],
+      "edges": [
+        [
+          0,
+          1,
+          120
+        ],
+        [
+          0,
+          2,
+          180
+        ],
+        [
+          1,
+          2,
+          60
+        ],
+        [
+          0,
+          3,
+          90
+        ],
+        [
+          1,
+          3,
+          150
+        ],
+        [
+          2,
+          3,
+          90
+        ]
+      ],
+      "matched": 46031,
+      "miss": 1065841,
+      "pending": 0,
+      "examples": {
+        "matched": "1900-03-12T18:30:00+08:00",
+        "miss": "1900-01-31T00:30:00+08:00",
+        "pairedContrast": "1900-03-12T17:30:00+08:00"
+      }
+    },
+    {
+      "id": "large-learning",
+      "name": "大學習三角",
+      "english": "Large Learning Triangle",
+      "group": "相位圖形",
+      "reading": "三條邊各為 90°、120°、150°。頂點互換後，仍以同一組行星計數。",
+      "source": "https://astrologicalpsychology.org/wp-content/uploads/2023/12/33ea1-figures_2.3.40-43_aspect_figures.pdf",
+      "aliases": [],
+      "edges": [
+        [
+          0,
+          1,
+          90
+        ],
+        [
+          0,
+          2,
+          150
+        ],
+        [
+          1,
+          2,
+          120
+        ]
+      ],
+      "matched": 229432,
+      "miss": 882440,
+      "pending": 0,
+      "examples": {
+        "matched": "1900-02-12T19:30:00+08:00",
+        "miss": "1900-01-31T00:30:00+08:00",
+        "pairedContrast": "1900-02-12T18:30:00+08:00"
+      }
+    },
+    {
+      "id": "quintile-triangle",
+      "name": "五分相三角",
+      "english": "Quintile Triangle",
+      "group": "相位圖形",
+      "reading": "兩條 72° 邊與一條 144° 邊。五分相與倍五分相共用小相位容許度。",
+      "source": null,
+      "aliases": [],
+      "edges": [
+        [
+          0,
+          1,
+          72
+        ],
+        [
+          0,
+          2,
+          144
+        ],
+        [
+          1,
+          2,
+          72
+        ]
+      ],
+      "matched": 49462,
+      "miss": 1062410,
+      "pending": 0,
+      "examples": {
+        "matched": "1900-02-14T20:30:00+08:00",
+        "miss": "1900-01-31T00:30:00+08:00",
+        "pairedContrast": "1900-02-14T19:30:00+08:00"
+      }
+    },
+    {
+      "id": "pentagram",
+      "name": "五芒星",
+      "english": "Grand Quintile",
+      "group": "相位圖形",
+      "reading": "五顆行星接近正五邊形，同時計入五條 72° 外邊與五條 144° 對角線。",
+      "source": null,
+      "aliases": [],
+      "edges": [
+        [
+          0,
+          1,
+          72
+        ],
+        [
+          0,
+          2,
+          144
+        ],
+        [
+          1,
+          2,
+          72
+        ],
+        [
+          0,
+          3,
+          144
+        ],
+        [
+          1,
+          3,
+          144
+        ],
+        [
+          2,
+          3,
+          72
+        ],
+        [
+          0,
+          4,
+          72
+        ],
+        [
+          1,
+          4,
+          144
+        ],
+        [
+          2,
+          4,
+          144
+        ],
+        [
+          3,
+          4,
+          72
+        ]
+      ],
+      "matched": 9,
+      "miss": 1111863,
+      "pending": 0,
+      "examples": {
+        "miss": "1900-01-31T00:30:00+08:00",
+        "matched": "1909-04-08T18:30:00+08:00",
+        "pairedContrast": "1909-04-08T17:30:00+08:00"
+      }
+    },
+    {
+      "id": "sign-stellium",
+      "name": "同星座群星",
+      "english": "Sign Stellium",
+      "group": "群星",
+      "reading": "同一星座至少有三顆行星，可同時出現兩組。這條只查星座歸屬。",
+      "source": null,
+      "aliases": [],
+      "matched": 750534,
+      "miss": 361338,
+      "pending": 0,
+      "examples": {
+        "matched": "1900-01-31T00:30:00+08:00",
+        "miss": "1900-02-15T08:30:00+08:00",
+        "pairedContrast": "1900-02-15T08:30:00+08:00"
+      }
+    },
+    {
+      "id": "house-stellium",
+      "name": "同宮群星",
+      "english": "House Stellium",
+      "group": "群星",
+      "reading": "同一宮位至少有三顆行星。若出生地未提供，宮位留待補資料。",
+      "source": null,
+      "aliases": [],
+      "matched": 750534,
+      "miss": 361338,
+      "pending": 0,
+      "examples": {
+        "matched": "1900-01-31T00:30:00+08:00",
+        "miss": "1900-02-15T08:30:00+08:00",
+        "pairedContrast": "1900-02-15T08:30:00+08:00"
+      }
+    },
+    {
+      "id": "conjunction-cluster",
+      "name": "緊密合相群",
+      "english": "Conjunction Cluster",
+      "group": "群星",
+      "reading": "至少三顆行星，任兩顆的角距都在合相容許度內。列出每個最大的合相群。",
+      "source": null,
+      "aliases": [],
+      "matched": 148786,
+      "miss": 963086,
+      "pending": 0,
+      "examples": {
+        "matched": "1900-01-31T00:30:00+08:00",
+        "miss": "1900-01-31T14:30:00+08:00",
+        "pairedContrast": "1900-01-31T14:30:00+08:00"
+      }
+    },
+    {
+      "id": "bundle",
+      "name": "束狀",
+      "english": "Bundle",
+      "group": "全盤分布",
+      "reading": "十顆行星能放進不超過 120° 的連續圓弧。",
+      "source": "https://www.astro.com/astrology/in_jonespatterns_e.htm",
+      "aliases": [],
+      "matched": 14873,
+      "miss": 1096999,
+      "pending": 0,
+      "examples": {
+        "miss": "1900-01-31T00:30:00+08:00",
+        "matched": "1942-07-09T09:30:00+08:00",
+        "pairedContrast": "1942-07-09T08:30:00+08:00"
+      }
+    },
+    {
+      "id": "bowl",
+      "name": "碗狀",
+      "english": "Bowl",
+      "group": "全盤分布",
+      "reading": "最短覆蓋弧為 150° 至 180°，其餘九段相鄰空隙各小於 60°。",
+      "source": "https://www.astro.com/astrology/in_jonespatterns_e.htm",
+      "aliases": [],
+      "matched": 62021,
+      "miss": 1049851,
+      "pending": 0,
+      "examples": {
+        "miss": "1900-01-31T00:30:00+08:00",
+        "matched": "1906-03-01T13:30:00+08:00",
+        "pairedContrast": "1906-03-01T12:30:00+08:00"
+      }
+    },
+    {
+      "id": "bucket",
+      "name": "桶狀",
+      "english": "Bucket",
+      "group": "全盤分布",
+      "reading": "取出一顆作桶柄，餘下九顆落入 120° 至 180° 的弧，桶柄兩側各空出至少 60°。",
+      "source": "https://www.astro.com/astrology/in_jonespatterns_e.htm",
+      "aliases": [],
+      "matched": 164045,
+      "miss": 947827,
+      "pending": 0,
+      "examples": {
+        "miss": "1900-01-31T00:30:00+08:00",
+        "matched": "1906-03-10T09:30:00+08:00",
+        "pairedContrast": "1906-03-10T08:30:00+08:00"
+      }
+    },
+    {
+      "id": "locomotive",
+      "name": "火車頭",
+      "english": "Locomotive",
+      "group": "全盤分布",
+      "reading": "最大空隙介於 105° 與 135°，其餘每段均小於 60°。空隙的兩端可以由圓周次序查出。",
+      "source": "https://www.astro.com/astrology/in_jonespatterns_e.htm",
+      "aliases": [],
+      "matched": 74524,
+      "miss": 1037348,
+      "pending": 0,
+      "examples": {
+        "matched": "1900-10-04T01:30:00+08:00",
+        "miss": "1900-01-31T00:30:00+08:00",
+        "pairedContrast": "1900-10-04T00:30:00+08:00"
+      }
+    },
+    {
+      "id": "seesaw",
+      "name": "蹺蹺板",
+      "english": "Seesaw",
+      "group": "全盤分布",
+      "reading": "恰有兩段至少 60° 的空隙，各群至少兩顆，且兩群之間至少有一組對分相。",
+      "source": "https://www.astro.com/astrology/in_jonespatterns_e.htm",
+      "aliases": [],
+      "matched": 289360,
+      "miss": 822512,
+      "pending": 0,
+      "examples": {
+        "matched": "1900-01-31T00:30:00+08:00",
+        "miss": "1900-02-04T16:30:00+08:00",
+        "pairedContrast": "1900-02-04T16:30:00+08:00"
+      }
+    },
+    {
+      "id": "splay",
+      "name": "三足形",
+      "english": "Splay",
+      "group": "全盤分布",
+      "reading": "以至少 50° 的空隙切出恰好三群，每群至少兩顆。這是本版辨認三個聚點的門檻。",
+      "source": "https://www.astro.com/astrology/in_jonespatterns_e.htm",
+      "aliases": [],
+      "matched": 96510,
+      "miss": 1015362,
+      "pending": 0,
+      "examples": {
+        "matched": "1900-02-20T03:30:00+08:00",
+        "miss": "1900-01-31T00:30:00+08:00",
+        "pairedContrast": "1900-02-20T02:30:00+08:00"
+      }
+    },
+    {
+      "id": "splash",
+      "name": "散點形",
+      "english": "Splash",
+      "group": "全盤分布",
+      "reading": "十顆行星散在至少八個星座，最大相鄰空隙不超過 60°。",
+      "source": "https://www.astro.com/astrology/in_jonespatterns_e.htm",
+      "aliases": [],
+      "matched": 2837,
+      "miss": 1109035,
+      "pending": 0,
+      "examples": {
+        "miss": "1900-01-31T00:30:00+08:00",
+        "matched": "1903-08-14T03:30:00+08:00",
+        "pairedContrast": "1903-08-14T02:30:00+08:00"
+      }
+    }
+  ],
+  "signatures": {},
+  "years": [
+    {
+      "year": 1900,
+      "file": "1900.patterns.jsonl.gz",
+      "charts": 8040,
+      "bytes": 29460,
+      "sha256": "ccf6ef897ba2104ef19ddfceb2a845ffe96e5bce439b1df207538a1bcd0f3199"
+    },
+    {
+      "year": 1901,
+      "file": "1901.patterns.jsonl.gz",
+      "charts": 8760,
+      "bytes": 32904,
+      "sha256": "af088bba39a4225f3d225fb1a292fc8a78062443101ec9db7a0df5bc7e6d1744"
+    },
+    {
+      "year": 1902,
+      "file": "1902.patterns.jsonl.gz",
+      "charts": 8760,
+      "bytes": 32821,
+      "sha256": "f6a809f45cccd02f3931af849fc7bcfad845a8238bfc2fa1eb0a22662a1ba7be"
+    },
+    {
+      "year": 1903,
+      "file": "1903.patterns.jsonl.gz",
+      "charts": 8760,
+      "bytes": 32983,
+      "sha256": "f85dbe4675bdd7969070e547baf8b706dd7465a0824b348a95a65a2da4b08a21"
+    },
+    {
+      "year": 1904,
+      "file": "1904.patterns.jsonl.gz",
+      "charts": 8784,
+      "bytes": 32810,
+      "sha256": "3ef1090f90e2cd1b796c1277a88d8e5fa04048583a3e71f19e8abc85572b131d"
+    },
+    {
+      "year": 1905,
+      "file": "1905.patterns.jsonl.gz",
+      "charts": 8760,
+      "bytes": 33089,
+      "sha256": "44b788618f76f9dcc2295a016ce2b9a56905d84aca8001234225cce17f26e644"
+    },
+    {
+      "year": 1906,
+      "file": "1906.patterns.jsonl.gz",
+      "charts": 8760,
+      "bytes": 32888,
+      "sha256": "17758ed25456497f5d72266be190d892c81a19096dede421f2726d2217ee3739"
+    },
+    {
+      "year": 1907,
+      "file": "1907.patterns.jsonl.gz",
+      "charts": 8760,
+      "bytes": 32030,
+      "sha256": "36f7716371ed1b9859f3cd0477315567ea77750ccac832def64f466c6488d488"
+    },
+    {
+      "year": 1908,
+      "file": "1908.patterns.jsonl.gz",
+      "charts": 8784,
+      "bytes": 32823,
+      "sha256": "46fafffba1d187f392856c8a2d42ebccba44bea2cbf2810b8b1fba1686faa71c"
+    },
+    {
+      "year": 1909,
+      "file": "1909.patterns.jsonl.gz",
+      "charts": 8760,
+      "bytes": 33113,
+      "sha256": "58b5dc8cbe11521a1a6da897e19f1582aff1e082770fd0b60050a3e90e9f8cf6"
+    },
+    {
+      "year": 1910,
+      "file": "1910.patterns.jsonl.gz",
+      "charts": 8760,
+      "bytes": 32573,
+      "sha256": "48cf24c0dcb0a9800d398074bb5ce67a16ca9f81621bc297cd2211ebd73a1f16"
+    },
+    {
+      "year": 1911,
+      "file": "1911.patterns.jsonl.gz",
+      "charts": 8760,
+      "bytes": 33384,
+      "sha256": "c2e9d85865b194f87db333121d9dde5660359ab10f40062e74c2efba049845c6"
+    },
+    {
+      "year": 1912,
+      "file": "1912.patterns.jsonl.gz",
+      "charts": 8784,
+      "bytes": 33502,
+      "sha256": "4afb2f3a30b43bb4bcf85f2ba114ddfdec5434c6bd22989dfc8a98910835fbaf"
+    },
+    {
+      "year": 1913,
+      "file": "1913.patterns.jsonl.gz",
+      "charts": 8760,
+      "bytes": 32656,
+      "sha256": "046b482d2786f1b13b09e0cf86f16c83465e4c9f7f7de21f92b02de3c3385674"
+    },
+    {
+      "year": 1914,
+      "file": "1914.patterns.jsonl.gz",
+      "charts": 8760,
+      "bytes": 31670,
+      "sha256": "01ee1f11142295b9600299c106f09c91e17557a0797504aaffdf6192c8a65f78"
+    },
+    {
+      "year": 1915,
+      "file": "1915.patterns.jsonl.gz",
+      "charts": 8760,
+      "bytes": 32019,
+      "sha256": "3f1fc936976691a63bab84adf40988a51278bcd7a1d5a5cccc38b2e561f8d178"
+    },
+    {
+      "year": 1916,
+      "file": "1916.patterns.jsonl.gz",
+      "charts": 8784,
+      "bytes": 32781,
+      "sha256": "e1a91015b6cba0c24ab31c76dd04b51a38c8d60a5d47257ee79e6b524f901106"
+    },
+    {
+      "year": 1917,
+      "file": "1917.patterns.jsonl.gz",
+      "charts": 8760,
+      "bytes": 32653,
+      "sha256": "75795e05df2380ee7f7b242f3725bd99655de9f01eacba7b4364779a080e45ee"
+    },
+    {
+      "year": 1918,
+      "file": "1918.patterns.jsonl.gz",
+      "charts": 8760,
+      "bytes": 32747,
+      "sha256": "e45e9927432058f28f108de3a828d08a4f24d230e1c44c15bcc3b637ece8f7df"
+    },
+    {
+      "year": 1919,
+      "file": "1919.patterns.jsonl.gz",
+      "charts": 8760,
+      "bytes": 31912,
+      "sha256": "3c532cd166eb824d281ae4ae1ae22868ae9a725e741e41a1c44defd493d51757"
+    },
+    {
+      "year": 1920,
+      "file": "1920.patterns.jsonl.gz",
+      "charts": 8784,
+      "bytes": 33814,
+      "sha256": "422bde35df8fea8f88476751b8d2894bd034ce4b531165d6b12804af99cef178"
+    },
+    {
+      "year": 1921,
+      "file": "1921.patterns.jsonl.gz",
+      "charts": 8760,
+      "bytes": 32928,
+      "sha256": "d9c4661f58a3c70120ccadc7a5552607d211bc973d8398d38435b4d3567626c9"
+    },
+    {
+      "year": 1922,
+      "file": "1922.patterns.jsonl.gz",
+      "charts": 8760,
+      "bytes": 34261,
+      "sha256": "31b04dd50c46be65ed04abdca06c0ab232142412456fd0a634d00564892995e8"
+    },
+    {
+      "year": 1923,
+      "file": "1923.patterns.jsonl.gz",
+      "charts": 8760,
+      "bytes": 34077,
+      "sha256": "76d23331ca5179eba9e639ec7127cf25d117d68a26b6dd3bd25c260708415f00"
+    },
+    {
+      "year": 1924,
+      "file": "1924.patterns.jsonl.gz",
+      "charts": 8784,
+      "bytes": 33354,
+      "sha256": "987a50733418bde58c8a072c83ce6a02a2176638ca089d26fbb46e42258352a7"
+    },
+    {
+      "year": 1925,
+      "file": "1925.patterns.jsonl.gz",
+      "charts": 8760,
+      "bytes": 33479,
+      "sha256": "1fd31af64bf0615c60058dd47b4649d750a1a17f497fddb0c1b6b2034b412ec4"
+    },
+    {
+      "year": 1926,
+      "file": "1926.patterns.jsonl.gz",
+      "charts": 8760,
+      "bytes": 33350,
+      "sha256": "94ef76297c53fa3820501a78470097325f97123f2ac6d0d10f7ec0cf793796fc"
+    },
+    {
+      "year": 1927,
+      "file": "1927.patterns.jsonl.gz",
+      "charts": 8760,
+      "bytes": 32065,
+      "sha256": "6ebe2ffc7f31362c17da50de20d47d608a110e0279de09076ef5ddf9b36dcd22"
+    },
+    {
+      "year": 1928,
+      "file": "1928.patterns.jsonl.gz",
+      "charts": 8784,
+      "bytes": 32520,
+      "sha256": "540e446f5af3ae5cb25ab3ebb7e20f018aacf01f5123fb43638ee9119c55dc64"
+    },
+    {
+      "year": 1929,
+      "file": "1929.patterns.jsonl.gz",
+      "charts": 8760,
+      "bytes": 32507,
+      "sha256": "adf9a16e0a0b7ad64b6b3d1daaa957729a9b5d282a5506d6a7842081a7ddf1aa"
+    },
+    {
+      "year": 1930,
+      "file": "1930.patterns.jsonl.gz",
+      "charts": 8760,
+      "bytes": 33247,
+      "sha256": "8bd64f4f1ac0eee33660f3f6512428a72d9e1f4c0b07ca9b3373aa974842151c"
+    },
+    {
+      "year": 1931,
+      "file": "1931.patterns.jsonl.gz",
+      "charts": 8760,
+      "bytes": 33347,
+      "sha256": "d774371f1f19a7a66bf3c90d545db91bae4457e8989a8307f360fb31f3f253a1"
+    },
+    {
+      "year": 1932,
+      "file": "1932.patterns.jsonl.gz",
+      "charts": 8784,
+      "bytes": 32852,
+      "sha256": "e5fea32d40416bde6774605e894603268121f7fa1a35bd539e4871f3e021e4db"
+    },
+    {
+      "year": 1933,
+      "file": "1933.patterns.jsonl.gz",
+      "charts": 8760,
+      "bytes": 32773,
+      "sha256": "7c7957c338781075b92a89b3545d8f9576fdc48ae81e859c61c4a97a0114bf29"
+    },
+    {
+      "year": 1934,
+      "file": "1934.patterns.jsonl.gz",
+      "charts": 8760,
+      "bytes": 33245,
+      "sha256": "810d6ca8b27d1baf7a386cc76109f5af4c6bb4ff40d8c1e14f3f18238ff91ba5"
+    },
+    {
+      "year": 1935,
+      "file": "1935.patterns.jsonl.gz",
+      "charts": 8760,
+      "bytes": 33268,
+      "sha256": "1a4528b5812b16d36cae06df736fa6ffae34b0307ee5a9ab0aaf1f2f836b8585"
+    },
+    {
+      "year": 1936,
+      "file": "1936.patterns.jsonl.gz",
+      "charts": 8784,
+      "bytes": 32453,
+      "sha256": "685367dcc39c305b20f20c48260c81e81197dbadb153065f24e0d68298ec852e"
+    },
+    {
+      "year": 1937,
+      "file": "1937.patterns.jsonl.gz",
+      "charts": 8760,
+      "bytes": 33329,
+      "sha256": "070d0466bd958b73dadcaa1d907552cace7d7e1dfa0743a7c38155e1ec740cf1"
+    },
+    {
+      "year": 1938,
+      "file": "1938.patterns.jsonl.gz",
+      "charts": 8760,
+      "bytes": 32387,
+      "sha256": "879f204c99309db23c46a64315aa3095b434b7b0e31807384fcff1a68878c87a"
+    },
+    {
+      "year": 1939,
+      "file": "1939.patterns.jsonl.gz",
+      "charts": 8760,
+      "bytes": 33086,
+      "sha256": "00f405a1d2003c5d7da40954b0fada37d3bed388bf5d52cac9461d6009f9e8aa"
+    },
+    {
+      "year": 1940,
+      "file": "1940.patterns.jsonl.gz",
+      "charts": 8784,
+      "bytes": 32073,
+      "sha256": "d462eb43fbd92d632106d079fa703bceb05405827a9c7f3d747b11127b6357f1"
+    },
+    {
+      "year": 1941,
+      "file": "1941.patterns.jsonl.gz",
+      "charts": 8760,
+      "bytes": 32081,
+      "sha256": "aa7fce6d1b31f2edaa53920ab86c063eae793323c2e18a83f647c60ea5418d21"
+    },
+    {
+      "year": 1942,
+      "file": "1942.patterns.jsonl.gz",
+      "charts": 8760,
+      "bytes": 32218,
+      "sha256": "9a73f98e1dc43b1a9c40988dd998e790b27ab59694b0305ba0c5e8aad6d125a3"
+    },
+    {
+      "year": 1943,
+      "file": "1943.patterns.jsonl.gz",
+      "charts": 8760,
+      "bytes": 32828,
+      "sha256": "8f3a6cd06de37e53baa65ffbef5978744df123fb6a9dc4d9ce9d273d136a129d"
+    },
+    {
+      "year": 1944,
+      "file": "1944.patterns.jsonl.gz",
+      "charts": 8784,
+      "bytes": 32748,
+      "sha256": "6b6126834d44c8dc89eec0f91407e0397b644f66fc8ffddcb478a15e5350f108"
+    },
+    {
+      "year": 1945,
+      "file": "1945.patterns.jsonl.gz",
+      "charts": 8760,
+      "bytes": 32927,
+      "sha256": "ec7eaf370784e3f80b2266425373f169435984b25822d66852ab7fdfec75e574"
+    },
+    {
+      "year": 1946,
+      "file": "1946.patterns.jsonl.gz",
+      "charts": 8760,
+      "bytes": 32713,
+      "sha256": "698640c936e19a961a0033c8fe795064c75ce7896ec251ff731383bc9fff6205"
+    },
+    {
+      "year": 1947,
+      "file": "1947.patterns.jsonl.gz",
+      "charts": 8760,
+      "bytes": 32078,
+      "sha256": "ad17d968435fd7324328b4e1311a1404514e021e8c9d3bc0a335d762723db55a"
+    },
+    {
+      "year": 1948,
+      "file": "1948.patterns.jsonl.gz",
+      "charts": 8784,
+      "bytes": 32543,
+      "sha256": "00e2d30613111c37c444862e7efb56fb9235095a75604bcb42b3a0bfad2eed3a"
+    },
+    {
+      "year": 1949,
+      "file": "1949.patterns.jsonl.gz",
+      "charts": 8760,
+      "bytes": 32515,
+      "sha256": "116230cb9836bdafe6cb151198d4cb3d9a2d6e59f85ea36a6b3e7c0b4f69ee21"
+    },
+    {
+      "year": 1950,
+      "file": "1950.patterns.jsonl.gz",
+      "charts": 8760,
+      "bytes": 33330,
+      "sha256": "cd3b509a655af0d355b855ff42657dd391ba839f37c040a9657e681c6ae7a72d"
+    },
+    {
+      "year": 1951,
+      "file": "1951.patterns.jsonl.gz",
+      "charts": 8760,
+      "bytes": 32600,
+      "sha256": "d8a1320d32acdfd5b490effc649318708b36b3aa7529dc60c1ceb230d4913543"
+    },
+    {
+      "year": 1952,
+      "file": "1952.patterns.jsonl.gz",
+      "charts": 8784,
+      "bytes": 33329,
+      "sha256": "a88410f8eb99b2b5f554cf1987ef95af00ee91851ea75ea7041018c6ebd297f4"
+    },
+    {
+      "year": 1953,
+      "file": "1953.patterns.jsonl.gz",
+      "charts": 8760,
+      "bytes": 33089,
+      "sha256": "8ed0835fe93764664ed20c9d903d1bfffb5ecb37fa9c6a0600a5fbc0d2c4324d"
+    },
+    {
+      "year": 1954,
+      "file": "1954.patterns.jsonl.gz",
+      "charts": 8760,
+      "bytes": 32892,
+      "sha256": "5953f2fe8792dc41362b581ba15fd937a1f7620db3e51566dc6b6aadce9a5733"
+    },
+    {
+      "year": 1955,
+      "file": "1955.patterns.jsonl.gz",
+      "charts": 8760,
+      "bytes": 33213,
+      "sha256": "645e1403b6d760a2bbf076a0c539a07944eba9618c79d73cfb3e34d52fb63c19"
+    },
+    {
+      "year": 1956,
+      "file": "1956.patterns.jsonl.gz",
+      "charts": 8784,
+      "bytes": 33912,
+      "sha256": "0049077de0bff40a885483a96e4750cd98a9bdb11d5ac27600c15812b71725c9"
+    },
+    {
+      "year": 1957,
+      "file": "1957.patterns.jsonl.gz",
+      "charts": 8760,
+      "bytes": 32841,
+      "sha256": "f2c12da1a920111c9df65e0f13df5ebbf99e2ed110745493610ab444e9d19769"
+    },
+    {
+      "year": 1958,
+      "file": "1958.patterns.jsonl.gz",
+      "charts": 8760,
+      "bytes": 33026,
+      "sha256": "f2ff12f9a7abddcdf3eea0eac8a143469a3367e6969e563c36537504bdbc1782"
+    },
+    {
+      "year": 1959,
+      "file": "1959.patterns.jsonl.gz",
+      "charts": 8760,
+      "bytes": 33117,
+      "sha256": "4e337e975404a98e286578a5a7b9e6a44d4274207c2ebde3d26cacbc9498c7fc"
+    },
+    {
+      "year": 1960,
+      "file": "1960.patterns.jsonl.gz",
+      "charts": 8784,
+      "bytes": 33166,
+      "sha256": "c08695486fa310cd1b7c0a9a9e12987a36a1d0b7c80fa526f9823e32cb07fdb6"
+    },
+    {
+      "year": 1961,
+      "file": "1961.patterns.jsonl.gz",
+      "charts": 8760,
+      "bytes": 32625,
+      "sha256": "2be304559462c70726e31e26cdae0056860d63b5c64a17e1d738f2bc8d6bf321"
+    },
+    {
+      "year": 1962,
+      "file": "1962.patterns.jsonl.gz",
+      "charts": 8760,
+      "bytes": 33215,
+      "sha256": "1ce4e0d3aa23e5081477a989b3cb6232580f1f0461398e83b5df61d1d813fee2"
+    },
+    {
+      "year": 1963,
+      "file": "1963.patterns.jsonl.gz",
+      "charts": 8760,
+      "bytes": 33193,
+      "sha256": "fd8a79762bfef6f054f6a36678bf535d9b4f78bf0db6105b8e5679f8c348369d"
+    },
+    {
+      "year": 1964,
+      "file": "1964.patterns.jsonl.gz",
+      "charts": 8784,
+      "bytes": 32859,
+      "sha256": "1b3f5059262f96422e7ee7eace14694cb4482fd487d1168362a3681c686ab551"
+    },
+    {
+      "year": 1965,
+      "file": "1965.patterns.jsonl.gz",
+      "charts": 8760,
+      "bytes": 32932,
+      "sha256": "4ef4ae383eeb207fe31e15610efa50583306ac2235390f6e3667de1a894b9768"
+    },
+    {
+      "year": 1966,
+      "file": "1966.patterns.jsonl.gz",
+      "charts": 8760,
+      "bytes": 32594,
+      "sha256": "dc224ca2691826633302dd21ab87e6660c6e4e77c36aca319894917ec3f3db1d"
+    },
+    {
+      "year": 1967,
+      "file": "1967.patterns.jsonl.gz",
+      "charts": 8760,
+      "bytes": 33339,
+      "sha256": "f28ac8446bddf3fb0021371744526208ecc20854758d7f3f53abf871a52610d8"
+    },
+    {
+      "year": 1968,
+      "file": "1968.patterns.jsonl.gz",
+      "charts": 8784,
+      "bytes": 33091,
+      "sha256": "19c02f394745d9682a442d9f11fe1bbf0e444e835dfbcb30cbc9ab0b5798a10e"
+    },
+    {
+      "year": 1969,
+      "file": "1969.patterns.jsonl.gz",
+      "charts": 8760,
+      "bytes": 32459,
+      "sha256": "d2d347e1786f272f5aa69853a8e4c571e5327d02110fff049829e940d718da63"
+    },
+    {
+      "year": 1970,
+      "file": "1970.patterns.jsonl.gz",
+      "charts": 8760,
+      "bytes": 32270,
+      "sha256": "f3ca28fc5041703a089467dd658859689a894b9a527b70b66b47418c93c1e5c8"
+    },
+    {
+      "year": 1971,
+      "file": "1971.patterns.jsonl.gz",
+      "charts": 8760,
+      "bytes": 33134,
+      "sha256": "b605406eea451936fdaa1a9d9f09ce45395ed647edb4b5b8bb82048419be7552"
+    },
+    {
+      "year": 1972,
+      "file": "1972.patterns.jsonl.gz",
+      "charts": 8784,
+      "bytes": 32820,
+      "sha256": "29d94a3b9564629477627b958d2b6acd80bc544291b5464bf61588754a2e4ce7"
+    },
+    {
+      "year": 1973,
+      "file": "1973.patterns.jsonl.gz",
+      "charts": 8760,
+      "bytes": 33489,
+      "sha256": "9e5c4b498472e3e98c90070c8e1ab8622b035d3df4399e0f5a3f2121290eb112"
+    },
+    {
+      "year": 1974,
+      "file": "1974.patterns.jsonl.gz",
+      "charts": 8760,
+      "bytes": 32877,
+      "sha256": "124ce6b39b7bf14c3428075283a9249a7ef6257b5e9a11121d8718f95d7fd1e2"
+    },
+    {
+      "year": 1975,
+      "file": "1975.patterns.jsonl.gz",
+      "charts": 8760,
+      "bytes": 33446,
+      "sha256": "31f7659312bc40345093b633ace2e9949cc99227703db6069ebe01c24db72cc4"
+    },
+    {
+      "year": 1976,
+      "file": "1976.patterns.jsonl.gz",
+      "charts": 8784,
+      "bytes": 32796,
+      "sha256": "622678128f31306e8b2a908c5447ad28e2172a5ae424d2dff6226de9b2e487ca"
+    },
+    {
+      "year": 1977,
+      "file": "1977.patterns.jsonl.gz",
+      "charts": 8760,
+      "bytes": 33536,
+      "sha256": "819ad9d508f9d9388ebc3b78da8f5fc9e8f2aa86b1fb6eb9e87994af0a767b70"
+    },
+    {
+      "year": 1978,
+      "file": "1978.patterns.jsonl.gz",
+      "charts": 8760,
+      "bytes": 32487,
+      "sha256": "46483746cfd0de2a0b345c6f1bb8f7172c17f75ad34ce0a127f92c84fcc6335c"
+    },
+    {
+      "year": 1979,
+      "file": "1979.patterns.jsonl.gz",
+      "charts": 8760,
+      "bytes": 33255,
+      "sha256": "da7887e4449ec8d5ff9bef121721b716fc2ee86d77f0681aacaa8323246ba30c"
+    },
+    {
+      "year": 1980,
+      "file": "1980.patterns.jsonl.gz",
+      "charts": 8784,
+      "bytes": 33146,
+      "sha256": "1651bc4b44812e8c032f2d59ce77fb0cc4328f39391c794f3e4019b06acd25ac"
+    },
+    {
+      "year": 1981,
+      "file": "1981.patterns.jsonl.gz",
+      "charts": 8760,
+      "bytes": 32034,
+      "sha256": "be73dc270bb660b7ffbd2936b7e99472284ed1a9bffbccc8eeb8ed5038336850"
+    },
+    {
+      "year": 1982,
+      "file": "1982.patterns.jsonl.gz",
+      "charts": 8760,
+      "bytes": 31895,
+      "sha256": "1af31b48e5a8091f3d8d51b9c4146e7451c4b70f7b77cbb5ad56dcedbc120558"
+    },
+    {
+      "year": 1983,
+      "file": "1983.patterns.jsonl.gz",
+      "charts": 8760,
+      "bytes": 31700,
+      "sha256": "4078360f84f63c61bb838b3e8915cbb3881d90cba85efffa2004a52903b63db3"
+    },
+    {
+      "year": 1984,
+      "file": "1984.patterns.jsonl.gz",
+      "charts": 8784,
+      "bytes": 31954,
+      "sha256": "5a703ecb61d148675695830147221d532fc8ef0c215edfbfab65ba4917fc8bb3"
+    },
+    {
+      "year": 1985,
+      "file": "1985.patterns.jsonl.gz",
+      "charts": 8760,
+      "bytes": 32154,
+      "sha256": "05eb9473514983ade2b4e9bb88795532863622b5c32bbca72607a59241734f11"
+    },
+    {
+      "year": 1986,
+      "file": "1986.patterns.jsonl.gz",
+      "charts": 8760,
+      "bytes": 32784,
+      "sha256": "9b81b1e46b7a29ab7e5b455437cf9dce3a12b5d0bd43cac22784e66e0873413d"
+    },
+    {
+      "year": 1987,
+      "file": "1987.patterns.jsonl.gz",
+      "charts": 8760,
+      "bytes": 32209,
+      "sha256": "55fb3895a6ef27a13de374f1a97139cd0edb9dccb3b999bbc9631614896dc152"
+    },
+    {
+      "year": 1988,
+      "file": "1988.patterns.jsonl.gz",
+      "charts": 8784,
+      "bytes": 32914,
+      "sha256": "6a8b3094d08b66fd31a813262397cbd78845b776ced9e03cc42aa09a11bbf048"
+    },
+    {
+      "year": 1989,
+      "file": "1989.patterns.jsonl.gz",
+      "charts": 8760,
+      "bytes": 32066,
+      "sha256": "f29bea94e55962b83f3c63af33a53760331d0295fc6e28bc06b8b373cc0e0e25"
+    },
+    {
+      "year": 1990,
+      "file": "1990.patterns.jsonl.gz",
+      "charts": 8760,
+      "bytes": 32547,
+      "sha256": "8f753028b9e8d7dddfcfb78381b9f5ea7b30c47e016ed66d4ccac46346d0497f"
+    },
+    {
+      "year": 1991,
+      "file": "1991.patterns.jsonl.gz",
+      "charts": 8760,
+      "bytes": 32035,
+      "sha256": "4b8ff5038f72fdc601137849c5e79f34749a1f2b6f3e8f4935f51ca64e1f8241"
+    },
+    {
+      "year": 1992,
+      "file": "1992.patterns.jsonl.gz",
+      "charts": 8784,
+      "bytes": 32825,
+      "sha256": "e2eb02d989fc5fabe7fb25f8d5b55f955febdc2b38a2543ea9d1d427117d46f2"
+    },
+    {
+      "year": 1993,
+      "file": "1993.patterns.jsonl.gz",
+      "charts": 8760,
+      "bytes": 32596,
+      "sha256": "d6bc385f0164585b62c044f883fb8bbbff0cfb074564e38d5e09b0f470df19d1"
+    },
+    {
+      "year": 1994,
+      "file": "1994.patterns.jsonl.gz",
+      "charts": 8760,
+      "bytes": 32175,
+      "sha256": "620d9d41659b9af9779d01fc96e30363189ec57cea595ccbebca4f3f74e67a81"
+    },
+    {
+      "year": 1995,
+      "file": "1995.patterns.jsonl.gz",
+      "charts": 8760,
+      "bytes": 32189,
+      "sha256": "35855315f3e200d5b11b50377e48b56dd1e073ccf89d438a5dddd7ee2a6fe5b9"
+    },
+    {
+      "year": 1996,
+      "file": "1996.patterns.jsonl.gz",
+      "charts": 8784,
+      "bytes": 32933,
+      "sha256": "a1dff67d70fa83d640857b72f0b66cb04aa29aa244cd19265a0c878d3666f6dc"
+    },
+    {
+      "year": 1997,
+      "file": "1997.patterns.jsonl.gz",
+      "charts": 8760,
+      "bytes": 32688,
+      "sha256": "a3829f54a394d2e85412f4f4ce9c5389bc66a19b46832f9caf5d2f4f5bfc59cd"
+    },
+    {
+      "year": 1998,
+      "file": "1998.patterns.jsonl.gz",
+      "charts": 8760,
+      "bytes": 32375,
+      "sha256": "d9f7069abd25b6b8bf709dd55a6bdf4bd9b1db6b10690a782541a3305d89341f"
+    },
+    {
+      "year": 1999,
+      "file": "1999.patterns.jsonl.gz",
+      "charts": 8760,
+      "bytes": 33241,
+      "sha256": "1371d078484b7f3f448a9f3c17a0c9958b923a4fb19dd7ba8e2740176bdbf812"
+    },
+    {
+      "year": 2000,
+      "file": "2000.patterns.jsonl.gz",
+      "charts": 8784,
+      "bytes": 32569,
+      "sha256": "a812134fa2fdfeeaba1d5ca3b6433ad9192b6a0f4e759474c20bceb4a2dacbd2"
+    },
+    {
+      "year": 2001,
+      "file": "2001.patterns.jsonl.gz",
+      "charts": 8760,
+      "bytes": 32933,
+      "sha256": "4fa5641a242389dd2219c3e2517b3ea7fa224e4d78c94f8c06d47208c8d07045"
+    },
+    {
+      "year": 2002,
+      "file": "2002.patterns.jsonl.gz",
+      "charts": 8760,
+      "bytes": 32851,
+      "sha256": "1635cb26a97b97c264074a85a828b092b5041306fd8fba4a82b35d7d3b9a9eed"
+    },
+    {
+      "year": 2003,
+      "file": "2003.patterns.jsonl.gz",
+      "charts": 8760,
+      "bytes": 32701,
+      "sha256": "f85ea9bc3dbc289b9ce6a43f3c3f9d4f8ed2c18bdaabb5d2f4ec1bd262ee52ee"
+    },
+    {
+      "year": 2004,
+      "file": "2004.patterns.jsonl.gz",
+      "charts": 8784,
+      "bytes": 33228,
+      "sha256": "de9f8c613392b1023a124cfc8d0883a1efdf22614e0d197fedb0eb7f9cc24ff0"
+    },
+    {
+      "year": 2005,
+      "file": "2005.patterns.jsonl.gz",
+      "charts": 8760,
+      "bytes": 32941,
+      "sha256": "cfbd2b1de45fe34b00fc2ded96f03f88e0c1938955aaf6aabd5e367504b08ff8"
+    },
+    {
+      "year": 2006,
+      "file": "2006.patterns.jsonl.gz",
+      "charts": 8760,
+      "bytes": 32882,
+      "sha256": "8aa4e11d5d79ef897abfa4c4d1b57d82b1919cddaf9b1ea7ba89c72041bab5c9"
+    },
+    {
+      "year": 2007,
+      "file": "2007.patterns.jsonl.gz",
+      "charts": 8760,
+      "bytes": 33346,
+      "sha256": "2d31502bed034cc52faa6c890a3526ecf960bd790796941a89117467811c262e"
+    },
+    {
+      "year": 2008,
+      "file": "2008.patterns.jsonl.gz",
+      "charts": 8784,
+      "bytes": 32747,
+      "sha256": "cb07abfe0e7bce2d2d2e3cfb1398c8510c28c9718948b6fff5c7e534e54bb638"
+    },
+    {
+      "year": 2009,
+      "file": "2009.patterns.jsonl.gz",
+      "charts": 8760,
+      "bytes": 32749,
+      "sha256": "7fce8cc4e049667caf53dc233f753b5a917382dbabcce9db00ca6ce33238248a"
+    },
+    {
+      "year": 2010,
+      "file": "2010.patterns.jsonl.gz",
+      "charts": 8760,
+      "bytes": 33124,
+      "sha256": "4da98d5d645abc6f40b7ced9979019b186619c30016c80e9d30698ead41250ef"
+    },
+    {
+      "year": 2011,
+      "file": "2011.patterns.jsonl.gz",
+      "charts": 8760,
+      "bytes": 32816,
+      "sha256": "4804d40a455e752a959ef59f71da9533b261b2425857c6d982fe2bd20151b893"
+    },
+    {
+      "year": 2012,
+      "file": "2012.patterns.jsonl.gz",
+      "charts": 8784,
+      "bytes": 33506,
+      "sha256": "47823d93b412374d35297f428abbf3e233a96a781e1ad2d7a3fe20fb63cfcea6"
+    },
+    {
+      "year": 2013,
+      "file": "2013.patterns.jsonl.gz",
+      "charts": 8760,
+      "bytes": 33689,
+      "sha256": "1a62e742517773ce779fcbc31ab2cefc3631297969d10e256931735a175917c5"
+    },
+    {
+      "year": 2014,
+      "file": "2014.patterns.jsonl.gz",
+      "charts": 8760,
+      "bytes": 33211,
+      "sha256": "278bf455888968804b2f05d6a3113d913d21453747eee72daee3e3021a666e10"
+    },
+    {
+      "year": 2015,
+      "file": "2015.patterns.jsonl.gz",
+      "charts": 8760,
+      "bytes": 32752,
+      "sha256": "c9e632b6767beb70297fcf7189b0c95fe306b48e66b46ddf0edc4b040c9583e6"
+    },
+    {
+      "year": 2016,
+      "file": "2016.patterns.jsonl.gz",
+      "charts": 8784,
+      "bytes": 33500,
+      "sha256": "371438d5b44df7454acbae0ae56e79abb67609ba7825615a6f2e82fcdf6d5124"
+    },
+    {
+      "year": 2017,
+      "file": "2017.patterns.jsonl.gz",
+      "charts": 8760,
+      "bytes": 33260,
+      "sha256": "36518480e13b2da8160dae14db8c4045e7e644ec75e1df8444ba6bd72909886b"
+    },
+    {
+      "year": 2018,
+      "file": "2018.patterns.jsonl.gz",
+      "charts": 8760,
+      "bytes": 32724,
+      "sha256": "3dfe9349e1e4d115bf4a89881a4a6d8846aee1ff73138007302c11709e67d303"
+    },
+    {
+      "year": 2019,
+      "file": "2019.patterns.jsonl.gz",
+      "charts": 8760,
+      "bytes": 32675,
+      "sha256": "d34b6b819994e81d0922e9bd65ac5c3da01a2096273daec5a3c3118d3e37f3ea"
+    },
+    {
+      "year": 2020,
+      "file": "2020.patterns.jsonl.gz",
+      "charts": 8784,
+      "bytes": 31974,
+      "sha256": "7c2172f439bf0ceb7a2bf6221210cb4ebc4763cde237806d960f6bdde4ae1ed0"
+    },
+    {
+      "year": 2021,
+      "file": "2021.patterns.jsonl.gz",
+      "charts": 8760,
+      "bytes": 32271,
+      "sha256": "f1df0ac3d34e8f157322ddc91db5cca08206108c8df268f2cc73f3cb1468c526"
+    },
+    {
+      "year": 2022,
+      "file": "2022.patterns.jsonl.gz",
+      "charts": 8760,
+      "bytes": 32205,
+      "sha256": "fad0dff0aec377bbbf574225ed45ac1716f55738b752ba8fa9e4f35c866f004b"
+    },
+    {
+      "year": 2023,
+      "file": "2023.patterns.jsonl.gz",
+      "charts": 8760,
+      "bytes": 32668,
+      "sha256": "e0ad9339f6a6a1ec10c023630a7dea28686233f98d7fb683ab49b8635ab7e649"
+    },
+    {
+      "year": 2024,
+      "file": "2024.patterns.jsonl.gz",
+      "charts": 8784,
+      "bytes": 32924,
+      "sha256": "e2632001e43ab5c897fbbc90181ad1dc77afc7cf272f7d163916e2b4f6a4cd05"
+    },
+    {
+      "year": 2025,
+      "file": "2025.patterns.jsonl.gz",
+      "charts": 8760,
+      "bytes": 33094,
+      "sha256": "352cb0d8fa81a1792df040fc81cd3eab1ee043783afb1f115ec0677e799a23ff"
+    },
+    {
+      "year": 2026,
+      "file": "2026.patterns.jsonl.gz",
+      "charts": 8088,
+      "bytes": 30321,
+      "sha256": "670fe177753f1283c0160dfa5316a2440011ee676b58c3eb3f819b5050554d5d"
+    }
+  ],
+  "signatureExamples": {}
+}

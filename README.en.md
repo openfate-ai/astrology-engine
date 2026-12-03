@@ -2,7 +2,7 @@
   <source media="(prefers-color-scheme: dark) and (max-width: 700px)" srcset="docs/figures/hero-en-small-dark.webp">
   <source media="(max-width: 700px)" srcset="docs/figures/hero-en-small.webp">
   <source media="(prefers-color-scheme: dark)" srcset="docs/figures/hero-en-dark.webp">
-  <img src="docs/figures/hero-en.webp" width="100%" alt="OpenFate Western Astrology Engine v0.2.0. Ten bodies, Whole Sign and Equal houses, 1.11 million charts.">
+  <img src="docs/figures/hero-en.webp" width="100%" alt="OpenFate Western Astrology Engine v0.3.0. Ten bodies, Whole Sign and Equal houses, 1.11 million charts.">
 </picture>
 
 <p align="center">
@@ -13,7 +13,7 @@
   <a href="https://openfate-ai.github.io/astrology-engine/"><img alt="Online reader" src="https://img.shields.io/badge/reader-online-eaeaea?style=flat-square&labelColor=0e0e0d"></a>
 </p>
 
-<p align="center"><a href="https://openfate-ai.github.io/astrology-engine/#date=2024-04-09&hour=2&chapter=aspect"><strong>Read a chart</strong></a>　·　<a href="docs/aspects.md">Five-aspect lesson</a>　·　<a href="https://github.com/openfate-ai/astrology-engine/releases/tag/corpus-v1.0.0">Download the corpus</a>　·　<a href="#developer">Developer guide</a>　·　<a href="README.md">繁體中文</a>　·　<a href="README.zh-Hans.md">简体中文</a></p>
+<p align="center"><a href="https://openfate-ai.github.io/astrology-engine/#date=2024-04-09&hour=2&chapter=aspect"><strong>Read a chart</strong></a>　·　<a href="docs/aspects.md">Five-aspect lesson</a>　·　<a href="https://github.com/openfate-ai/astrology-engine/releases/tag/corpus-v1.0.0">Download the corpus</a>　·　<a href="#pattern-atlas">36 Western chart patterns</a>　·　<a href="#developer">Developer guide</a>　·　<a href="README.md">繁體中文</a>　·　<a href="README.zh-Hans.md">简体中文</a></p>
 
 <p align="center"><em>Every ephemeris source, house system and reading rule is public: check it, change it, and rebuild the whole corpus.</em></p>
 
@@ -47,6 +47,16 @@ At 18:00 UTC on April 8, 2024 the geocentric Sun and Moon were at tropical longi
 The celestial longitudes in both charts are identical; only the cusps move. [Full chart](examples/eclipse.json) · [Both sets of cusps](examples/houses.json) · [Method](docs/method.md)
 
 </details>
+
+<a id="pattern-atlas"></a>
+
+## 36 Western chart patterns
+
+Choose from 26 aspect figures, three stellium or conjunction rules and seven whole-chart distributions. A Kite links a Grand Trine to a fourth planet. The atlas shows the six angles, the allowed orbs and the first edge that fails on a comparison chart.
+
+[Explore the atlas](https://openfate-ai.github.io/astrology-engine/atlas/) · [Download the annual pattern indexes](https://github.com/openfate-ai/astrology-engine/releases/tag/patterns-v1.0.0) · [Reproduce the counts](atlas/)
+
+**Only nine sampled hours form a pentagram.** On 8 April 1909 at 18:30 UTC+8, all ten links between the Moon, Mars, Venus, Pluto and Jupiter fall within 2°. One hour earlier, the Moon–Venus separation is 146.400°, 2.400° from the required 144°. The other nine links still pass. [18:30 match](https://openfate-ai.github.io/astrology-engine/atlas/#rule=pentagram&id=1909-04-08T18%3A30%3A00%2B08%3A00) · [17:30 comparison](https://openfate-ai.github.io/astrology-engine/atlas/#rule=pentagram&id=1909-04-08T17%3A30%3A00%2B08%3A00)
 
 <a id="contents"></a>
 
@@ -102,8 +112,8 @@ The fixed 2024 archive samples twelve times per day at one location. Each row re
 Install the SDK into a Node.js 20 or newer project.
 
 ```sh
-curl -fLO https://github.com/openfate-ai/astrology-engine/releases/download/v0.2.0/openfate-astrology-engine-0.2.0.tgz
-npm install ./openfate-astrology-engine-0.2.0.tgz
+curl -fLO https://github.com/openfate-ai/astrology-engine/releases/download/v0.3.0/openfate-astrology-engine-0.3.0.tgz
+npm install ./openfate-astrology-engine-0.3.0.tgz
 ```
 
 Run this from the repository root. After installing the package, replace `require('.')` with `require('@openfate/astrology-engine')`.
@@ -154,6 +164,7 @@ The public profile uses Astronomy Engine 2.1.19, requires an explicit UTC offset
 
 | Date | Version | What changed |
 | :-- | :-- | :-- |
+| 2026‑12‑03 | SDK v0.3.0 | 36 Western chart patterns · [Atlas](https://openfate-ai.github.io/astrology-engine/atlas/) |
 | 2026‑12‑03 | SDK v0.2.0 | Thirteen Traditional Chinese chapters with rule branch and chart pointers; reproduce published chapters by corpus ID; online reader |
 | 2026‑12‑03 | Corpus v1.0.0 | 1,111,872 charts and 14,454,336 chapters, 1900–2026, in 127 annual files |
 | 2026‑12‑03 | SDK v0.1.0 | First release: ten bodies, five aspects, angles, Whole Sign and Equal houses, and a 4,392-row 2024 index |
