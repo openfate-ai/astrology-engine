@@ -13,7 +13,8 @@ At 18:00 UTC on April 8, 2024 the geocentric Sun and Moon were at tropical longi
 Install the SDK into a Node.js 20 or newer project.
 
 ```sh
-npm install https://github.com/openfate-ai/astrology-engine/releases/download/v0.1.0/openfate-astrology-engine-0.1.0.tgz
+curl -fLO https://github.com/openfate-ai/astrology-engine/releases/download/v0.1.0/openfate-astrology-engine-0.1.0.tgz
+npm install ./openfate-astrology-engine-0.1.0.tgz
 ```
 
 To run the examples with their original fixtures, clone the repository.
