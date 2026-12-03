@@ -16,6 +16,9 @@ jobs:
       - run: npm ci --ignore-scripts
       - run: npm test
       - run: npm run build
+      - name: Check all published pattern rules and representative charts
+        if: matrix.node == 22
+        run: node atlas/replay.cjs examples atlas
       - name: Reproduce the public index
         if: matrix.node == 22
         run: |
