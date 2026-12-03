@@ -1,4 +1,28 @@
-# OpenFate Western Astrology Engine
+<picture>
+  <source media="(prefers-color-scheme: dark) and (max-width: 700px)" srcset="docs/figures/hero-en-small-dark.webp">
+  <source media="(max-width: 700px)" srcset="docs/figures/hero-en-small.webp">
+  <source media="(prefers-color-scheme: dark)" srcset="docs/figures/hero-en-dark.webp">
+  <img src="docs/figures/hero-en.webp" width="100%" alt="OpenFate Western Astrology Engine v0.2.0. Ten bodies, Whole Sign and Equal houses, 1.11 million charts.">
+</picture>
+
+<p align="center">
+  <a href="https://github.com/openfate-ai/astrology-engine/releases/latest"><img alt="release" src="https://img.shields.io/github/v/release/openfate-ai/astrology-engine?style=flat-square&label=release&labelColor=0e0e0d&color=eaeaea"></a>
+  <a href="https://github.com/openfate-ai/astrology-engine/actions/workflows/ci.yml"><img alt="CI" src="https://img.shields.io/github/actions/workflow/status/openfate-ai/astrology-engine/ci.yml?branch=main&style=flat-square&label=tests&labelColor=0e0e0d&color=eaeaea"></a>
+  <a href="LICENSE"><img alt="Code: MIT" src="https://img.shields.io/badge/code-MIT-eaeaea?style=flat-square&labelColor=0e0e0d"></a>
+  <a href="https://creativecommons.org/licenses/by/4.0/"><img alt="Data: CC BY 4.0" src="https://img.shields.io/badge/data-CC%20BY%204.0-eaeaea?style=flat-square&labelColor=0e0e0d"></a>
+  <a href="https://openfate-ai.github.io/astrology-engine/"><img alt="Online reader" src="https://img.shields.io/badge/reader-online-eaeaea?style=flat-square&labelColor=0e0e0d"></a>
+</p>
+
+<p align="center"><a href="README.md">繁體中文</a>　·　<a href="README.zh-Hans.md">简体中文</a>　·　<a href="README.en.md">English</a></p>
+
+<p align="center"><em>Every ephemeris source, house system and reading rule is public: check it, change it, and rebuild the whole corpus.</em></p>
+
+<picture>
+  <source media="(prefers-color-scheme: dark) and (max-width: 700px)" srcset="docs/figures/stats-en-small-dark.webp">
+  <source media="(max-width: 700px)" srcset="docs/figures/stats-en-small.webp">
+  <source media="(prefers-color-scheme: dark)" srcset="docs/figures/stats-en-dark.webp">
+  <img src="docs/figures/stats-en.webp" width="100%" alt="1,111,872 birth moments, 14,454,336 reading chapters, 5 major aspects, sampled hourly from 1900 to 2026.">
+</picture>
 
 Explore 1,111,872 distinct hourly Western natal charts with thirteen Traditional Chinese chapters on the ten bodies, the Ascendant, the Midheaven and the closest major aspect. The 127 annual downloads contain **14,454,336 full chapters** from January 31, 1900 through December 3, 2026. Each chapter includes its rule and pointers to its chart evidence.
 
@@ -48,3 +72,44 @@ The offline suite checks longitude and latitude for ten bodies at two NASA/JPL H
 The fixed 2024 archive samples twelve times per day at one location. Run `npm run data` to reproduce it, `npm test` to check the contracts and `npm run build` to check the TypeScript declarations and npm package. [Annual index](data/2024.jsonl.gz) · [Manifest](data/manifest.json)
 
 The code uses [MIT](LICENSE). OpenFate's synthetic chart data uses [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). [Third-party notices](NOTICE.md)
+
+## Dataset at a glance
+
+| Edition | Samples | Reading chapters | Years | Sampling |
+| :-- | --: | --: | :-- | :-- |
+| **[v1.0.0](https://github.com/openfate-ai/astrology-engine/releases/tag/corpus-v1.0.0)** | **1,111,872** | **14,454,336** | 1900–2026 | 24 moments a day, Taipei |
+| [2024 index](data/) | 4,392 | — | 2024 | 12 moments a day, Taipei |
+| Change | ×253.2 | new | 1 year → 127 years | twice as many per day |
+
+## Changelog
+
+| Date | Version | What changed |
+| :-- | :-- | :-- |
+| 2026‑12‑03 | SDK v0.2.0 | Thirteen Traditional Chinese chapters with rule branch and chart pointers; reproduce published chapters by corpus ID; online reader |
+| 2026‑12‑03 | Corpus v1.0.0 | 1,111,872 charts and 14,454,336 chapters, 1900–2026, in 127 annual files |
+| 2026‑12‑03 | SDK v0.1.0 | First release: ten bodies, five aspects, angles, Whole Sign and Equal houses, and a 4,392-row 2024 index |
+
+Full history: [Releases](https://github.com/openfate-ai/astrology-engine/releases).
+
+## Open-source scope
+
+| In this repository | Stays on OpenFate.ai |
+| :-- | :-- |
+| Chart engine and reading rules (MIT) | Paid full reports |
+| Corpus and original readings (CC BY 4.0) | AI chat and Q&A |
+| Online reader and the five-aspect lesson | Accounts, points and membership |
+| NASA/JPL Horizons references, tests and rebuild scripts | Other systems such as Bazi have their own repositories |
+
+## Contributing
+
+Issues and pull requests are welcome. When you report a discrepancy, include the instant and UTC offset, latitude and longitude, house system, the degree you expected and your source. Run `npm ci` and `npm test` before opening a pull request. Details: [CONTRIBUTING.md](CONTRIBUTING.md) · [Code of Conduct](CODE_OF_CONDUCT.md)
+
+## About and contact
+
+**Mission**　Every degree in a chart should match astronomical data, and every paragraph should point to the aspect and rule behind it. So the ephemeris, the rules and the whole corpus are public, for anyone to recompute, challenge or rewrite.
+
+**Stack**　JavaScript (CommonJS with TypeScript declarations) · Astronomy Engine 2.1.19 · NASA/JPL Horizons and Swiss Ephemeris references · static reader on GitHub Pages · [OpenFate MCP](https://github.com/openfate-ai/openfate-mcp)
+
+**Related**　[Bazi engine](https://github.com/openfate-ai/bazi-engine) · [Zi Wei engine](https://github.com/openfate-ai/ziwei-engine) · [Astrology engine](https://github.com/openfate-ai/astrology-engine) · [MCP](https://github.com/openfate-ai/openfate-mcp)
+
+**Contact**　Questions and suggestions: open a [GitHub issue](https://github.com/openfate-ai/astrology-engine/issues). To chart your own birth time, use [OpenFate](https://openfate.ai/en/astro-chart?utm_source=github&utm_medium=readme&utm_campaign=astrology_engine).
