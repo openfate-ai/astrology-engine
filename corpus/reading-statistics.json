@@ -1,0 +1,113 @@
+{
+  "edition": "western-readings/1",
+  "unit": "Unicode code points of chapter.text including punctuation and spaces",
+  "records": 1111872,
+  "chapterCount": 14454336,
+  "textCharacters": 1535733837,
+  "topics": [
+    {
+      "id": "sun",
+      "chapters": 1111872,
+      "characters": 110047910,
+      "shortest": 93,
+      "longest": 108,
+      "distinctRuleIds": 144
+    },
+    {
+      "id": "moon",
+      "chapters": 1111872,
+      "characters": 107574768,
+      "shortest": 87,
+      "longest": 107,
+      "distinctRuleIds": 144
+    },
+    {
+      "id": "mercury",
+      "chapters": 1111872,
+      "characters": 115658167,
+      "shortest": 88,
+      "longest": 134,
+      "distinctRuleIds": 291
+    },
+    {
+      "id": "venus",
+      "chapters": 1111872,
+      "characters": 111152886,
+      "shortest": 91,
+      "longest": 127,
+      "distinctRuleIds": 290
+    },
+    {
+      "id": "mars",
+      "chapters": 1111872,
+      "characters": 112573768,
+      "shortest": 91,
+      "longest": 128,
+      "distinctRuleIds": 295
+    },
+    {
+      "id": "jupiter",
+      "chapters": 1111872,
+      "characters": 115839858,
+      "shortest": 89,
+      "longest": 127,
+      "distinctRuleIds": 320
+    },
+    {
+      "id": "saturn",
+      "chapters": 1111872,
+      "characters": 122526460,
+      "shortest": 92,
+      "longest": 131,
+      "distinctRuleIds": 341
+    },
+    {
+      "id": "uranus",
+      "chapters": 1111872,
+      "characters": 122581142,
+      "shortest": 91,
+      "longest": 131,
+      "distinctRuleIds": 379
+    },
+    {
+      "id": "neptune",
+      "chapters": 1111872,
+      "characters": 124852101,
+      "shortest": 95,
+      "longest": 131,
+      "distinctRuleIds": 349
+    },
+    {
+      "id": "pluto",
+      "chapters": 1111872,
+      "characters": 121301338,
+      "shortest": 95,
+      "longest": 127,
+      "distinctRuleIds": 309
+    },
+    {
+      "id": "ascendant",
+      "chapters": 1111872,
+      "characters": 129242818,
+      "shortest": 105,
+      "longest": 121,
+      "distinctRuleIds": 12
+    },
+    {
+      "id": "midheaven",
+      "chapters": 1111872,
+      "characters": 119179275,
+      "shortest": 96,
+      "longest": 112,
+      "distinctRuleIds": 12
+    },
+    {
+      "id": "aspect",
+      "chapters": 1111872,
+      "characters": 123203346,
+      "shortest": 96,
+      "longest": 120,
+      "distinctRuleIds": 210
+    }
+  ]
+}

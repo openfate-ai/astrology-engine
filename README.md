@@ -26,7 +26,7 @@
 
 從 **1,111,872 個出生時刻**讀西洋占星。每張星盤有 **13 章繁體中文解讀**，十個天體、上升、天頂各有一章，最後看哪兩個天體最接近精確相位。全庫共 **14,454,336 章**，可以查宮位、核對夾角，或下載整年全文。
 
-[讀日食前後的星盤](https://openfate-ai.github.io/astrology-engine/#date=2024-04-09&hour=2&chapter=aspect) · [下載 127 個年度成稿](https://github.com/openfate-ai/astrology-engine/releases/tag/corpus-v1.0.0) · [五種相位讀盤課](docs/aspects.md) · [判讀原始碼](src/readings.cjs) · [English](README.en.md)
+[讀日食前後的星盤](https://openfate-ai.github.io/astrology-engine/#date=2024-04-09&hour=2&chapter=aspect) · [下載 127 個年度成稿](https://github.com/openfate-ai/astrology-engine/releases/tag/corpus-v1.0.0) · [五種相位讀盤課](docs/aspects.md) · [逐步對讀兩張盤](corpus/READ_A_CHART.md) · [判讀原始碼](src/readings.cjs) · [English](README.en.md)
 
 <picture>
   <source media="(max-width: 670px)" srcset="docs/chart-small.webp">
@@ -49,6 +49,8 @@
 2024 年 4 月 9 日 02:30，以固定 UTC+8 和台北座標排盤，最緊密的一組是太陽合月亮，兩者相距約 0.09°。打開「相位」一章，再展開盤面依據，就能核對天體名稱、實際夾角與偏差。[打開這一章](https://openfate-ai.github.io/astrology-engine/#date=2024-04-09&hour=2&chapter=aspect)
 
 資料涵蓋 **1900-01-31 至 2026-12-03**。每天取二十四個不同時刻，全期固定同一組座標與時制。每行 JSON 都存有 13 章全文、規則和盤面引用。你可以取用一章，也可以改寫公開規則後重製自己的版本。[下載與重製方法](corpus/) · [完整單盤範例](examples/reading.json)
+
+逐章讀回年度壓縮檔，正文合計 **1,535,733,837 個字元**，含標點與空格。相同盤象可以用到同一段文字。每個年度的實際筆數、壓縮檔大小和 SHA-256 都能下載核對。[逐年清單](corpus/manifest.json) · [13 個主題的字數統計](corpus/reading-statistics.json)
 
 ## 在本機排一張盤
 

@@ -26,7 +26,7 @@
 
 Explore 1,111,872 distinct hourly Western natal charts with thirteen Traditional Chinese chapters on the ten bodies, the Ascendant, the Midheaven and the closest major aspect. The 127 annual downloads contain **14,454,336 full chapters** from January 31, 1900 through December 3, 2026. Each chapter includes its rule and pointers to its chart evidence.
 
-[Read a worked chart](https://openfate-ai.github.io/astrology-engine/#date=2024-04-09&hour=2&chapter=aspect) · [Download the annual files](https://github.com/openfate-ai/astrology-engine/releases/tag/corpus-v1.0.0) · [Reproduce the edition](corpus/) · [繁體中文](README.md)
+[Read a worked chart](https://openfate-ai.github.io/astrology-engine/#date=2024-04-09&hour=2&chapter=aspect) · [Download the annual files](https://github.com/openfate-ai/astrology-engine/releases/tag/corpus-v1.0.0) · [Worked comparison in Chinese](corpus/READ_A_CHART.md) · [Reproduce the edition](corpus/) · [繁體中文](README.md)
 
 <picture><source media="(max-width: 670px)" srcset="docs/chart-small.webp"><img width="100%" src="docs/chart.webp" alt="At 18:00 UTC on April 8, 2024, the Sun and Moon were 0.203 degrees apart. At the Taipei coordinates Venus moves from house 3 to house 2 when switching from Whole Sign to Equal houses."></picture>
 
@@ -35,6 +35,8 @@ Explore 1,111,872 distinct hourly Western natal charts with thirteen Traditional
 At 18:00 UTC on April 8, 2024 the geocentric Sun and Moon were at tropical longitudes 19.386° and 19.183°. For the Taipei coordinates (25.033° N, 121.5654° E), the Ascendant was 307.735°. Whole Sign starts house one at 300°. Equal starts at the Ascendant. This changes Venus (4.427°) from house three to two and Pluto (301.967°) from house one to twelve. The celestial longitudes in both charts are identical. [Full chart](examples/eclipse.json) · [Both sets of cusps](examples/houses.json)
 
 Call `readWesternChart(chart)` on a chart calculated with both coordinates. The edition samples 24 distinct hours per day with a fixed +08:00 offset, Taipei coordinates, Whole Sign houses and a 6° orb. [Full example](examples/reading.json)
+
+The published chapter bodies contain **1,535,733,837 Unicode code points**, including punctuation and whitespace. Similar placements can share text. [SHA-256 and counts by year](corpus/manifest.json) · [Text lengths by topic](corpus/reading-statistics.json)
 
 ## Run locally
 
