@@ -1,0 +1,247 @@
+{
+  "profile": "openfate-western-natal/1",
+  "instant": "2024-07-21T12:00:00.000Z",
+  "input": {
+    "datetime": "2024-07-21T12:00:00Z",
+    "orb": 1
+  },
+  "policy": {
+    "ephemeris": "astronomy-engine@2.1.19",
+    "zodiac": "tropical",
+    "frame": "geocentric-true-ecliptic-of-date",
+    "houseSystem": null,
+    "orbDegrees": 1
+  },
+  "angles": null,
+  "houses": [],
+  "positions": [
+    {
+      "body": "Sun",
+      "longitude": 119.21492293295597,
+      "latitude": 0.00004458435630099168,
+      "sign": "Cancer",
+      "degreeInSign": 29.21492293295597,
+      "speedDegPerDay": 0.9542638749944672,
+      "motion": "direct",
+      "house": null
+    },
+    {
+      "body": "Moon",
+      "longitude": 300.1697887956965,
+      "latitude": -4.707766634829942,
+      "sign": "Aquarius",
+      "degreeInSign": 0.16978879569649052,
+      "speedDegPerDay": 14.320383952564953,
+      "motion": "direct",
+      "house": null
+    },
+    {
+      "body": "Mercury",
+      "longitude": 146.1247919172621,
+      "latitude": -0.7803790149468048,
+      "sign": "Leo",
+      "degreeInSign": 26.124791917262087,
+      "speedDegPerDay": 0.986543477086343,
+      "motion": "direct",
+      "house": null
+    },
+    {
+      "body": "Venus",
+      "longitude": 132.06622418639324,
+      "latitude": 1.3987151582207957,
+      "sign": "Leo",
+      "degreeInSign": 12.066224186393242,
+      "speedDegPerDay": 1.2285060092985987,
+      "motion": "direct",
+      "house": null
+    },
+    {
+      "body": "Mars",
+      "longitude": 60.44108195898468,
+      "latitude": -0.7250960885825001,
+      "sign": "Gemini",
+      "degreeInSign": 0.4410819589846824,
+      "speedDegPerDay": 0.6919125531708232,
+      "motion": "direct",
+      "house": null
+    },
+    {
+      "body": "Jupiter",
+      "longitude": 72.44140536060308,
+      "latitude": -0.6920238621900188,
+      "sign": "Gemini",
+      "degreeInSign": 12.441405360603085,
+      "speedDegPerDay": 0.193971423081166,
+      "motion": "direct",
+      "house": null
+    },
+    {
+      "body": "Saturn",
+      "longitude": 349.0407149947332,
+      "latitude": -2.0677882359781936,
+      "sign": "Pisces",
+      "degreeInSign": 19.040714994733207,
+      "speedDegPerDay": -0.034830056850751134,
+      "motion": "retrograde",
+      "house": null
+    },
+    {
+      "body": "Uranus",
+      "longitude": 56.53192934096711,
+      "latitude": -0.2606108798574032,
+      "sign": "Taurus",
+      "degreeInSign": 26.53192934096711,
+      "speedDegPerDay": 0.03319793728451259,
+      "motion": "direct",
+      "house": null
+    },
+    {
+      "body": "Neptune",
+      "longitude": 359.83794364379264,
+      "latitude": -1.292868800219955,
+      "sign": "Pisces",
+      "degreeInSign": 29.83794364379264,
+      "speedDegPerDay": -0.010016214616371144,
+      "motion": "retrograde",
+      "house": null
+    },
+    {
+      "body": "Pluto",
+      "longitude": 300.9111082665977,
+      "latitude": -3.222327732942839,
+      "sign": "Aquarius",
+      "degreeInSign": 0.9111082665976937,
+      "speedDegPerDay": -0.023635693719825213,
+      "motion": "retrograde",
+      "house": null
+    }
+  ],
+  "aspects": [
+    {
+      "type": "opposition",
+      "angle": 180,
+      "separation": 179.04513413725948,
+      "orb": 0.9548658627405189,
+      "bodies": [
+        "Sun",
+        "Moon"
+      ],
+      "refs": [
+        "/positions/0/longitude",
+        "/positions/1/longitude"
+      ]
+    },
+    {
+      "type": "trine",
+      "angle": 120,
+      "separation": 119.37697928916333,
+      "orb": 0.6230207108366699,
+      "bodies": [
+        "Sun",
+        "Neptune"
+      ],
+      "refs": [
+        "/positions/0/longitude",
+        "/positions/8/longitude"
+      ]
+    },
+    {
+      "type": "trine",
+      "angle": 120,
+      "separation": 120.27129316328819,
+      "orb": 0.27129316328819186,
+      "bodies": [
+        "Moon",
+        "Mars"
+      ],
+      "refs": [
+        "/positions/1/longitude",
+        "/positions/4/longitude"
+      ]
+    },
+    {
+      "type": "sextile",
+      "angle": 60,
+      "separation": 59.66815484809615,
+      "orb": 0.331845151903849,
+      "bodies": [
+        "Moon",
+        "Neptune"
+      ],
+      "refs": [
+        "/positions/1/longitude",
+        "/positions/8/longitude"
+      ]
+    },
+    {
+      "type": "conjunction",
+      "angle": 0,
+      "separation": 0.7413194709012032,
+      "orb": 0.7413194709012032,
+      "bodies": [
+        "Moon",
+        "Pluto"
+      ],
+      "refs": [
+        "/positions/1/longitude",
+        "/positions/9/longitude"
+      ]
+    },
+    {
+      "type": "square",
+      "angle": 90,
+      "separation": 89.59286257629492,
+      "orb": 0.40713742370508044,
+      "bodies": [
+        "Mercury",
+        "Uranus"
+      ],
+      "refs": [
+        "/positions/2/longitude",
+        "/positions/7/longitude"
+      ]
+    },
+    {
+      "type": "sextile",
+      "angle": 60,
+      "separation": 59.62481882579016,
+      "orb": 0.37518117420984254,
+      "bodies": [
+        "Venus",
+        "Jupiter"
+      ],
+      "refs": [
+        "/positions/3/longitude",
+        "/positions/5/longitude"
+      ]
+    },
+    {
+      "type": "sextile",
+      "angle": 60,
+      "separation": 60.60313831519204,
+      "orb": 0.6031383151920409,
+      "bodies": [
+        "Mars",
+        "Neptune"
+      ],
+      "refs": [
+        "/positions/4/longitude",
+        "/positions/8/longitude"
+      ]
+    },
+    {
+      "type": "trine",
+      "angle": 120,
+      "separation": 119.52997369238699,
+      "orb": 0.47002630761301134,
+      "bodies": [
+        "Mars",
+        "Pluto"
+      ],
+      "refs": [
+        "/positions/4/longitude",
+        "/positions/9/longitude"
+      ]
+    }
+  ]
+}

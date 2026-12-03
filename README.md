@@ -2,7 +2,7 @@
 
 把一個出生時刻排成熱帶黃道星盤。**10 個天體、5 類主要相位、12 宮**，計算在本機完成。每條相位都附兩個黃經的資料位置，整宮制與等宮制可以在同一張盤上對讀。開放索引另收錄 **4,392 筆**固定時刻樣本。
 
-[English](README.en.md) · [看完整星盤](examples/eclipse.json) · [下載年度索引](data/2024.jsonl.gz) · [OpenFate MCP](https://github.com/openfate-ai/openfate-mcp#tools)
+[English](README.en.md) · [五種相位讀盤課](docs/aspects.md) · [看完整星盤](examples/eclipse.json) · [下載年度索引](data/2024.jsonl.gz) · [OpenFate MCP](https://github.com/openfate-ai/openfate-mcp#tools)
 
 <picture>
   <source media="(max-width: 670px)" srcset="docs/chart-small.webp">

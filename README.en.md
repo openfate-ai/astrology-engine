@@ -1,6 +1,6 @@
 # OpenFate Western Astrology Engine
 
-Calculate **10 geocentric bodies, 5 major aspects and 12 houses** locally in Node.js. Compare Whole Sign and Equal houses at one instant, or follow an aspect’s two references back to its longitudes. The open archive has **4,392 synthetic sample charts**. [繁體中文](README.md) · [Data and fields](data/README.md) · [MCP setup](https://github.com/openfate-ai/openfate-mcp#install)
+Calculate **10 geocentric bodies, 5 major aspects and 12 houses** locally in Node.js. Compare Whole Sign and Equal houses at one instant, or follow an aspect’s two references back to its longitudes. The open archive has **4,392 synthetic sample charts**. [繁體中文](README.md) · [Five aspects in one chart](docs/aspects.md) · [Data and fields](data/README.md) · [MCP setup](https://github.com/openfate-ai/openfate-mcp#install)
 
 <picture><source media="(max-width: 670px)" srcset="docs/chart-small.webp"><img width="100%" src="docs/chart.webp" alt="At 18:00 UTC on April 8, 2024, the Sun and Moon were 0.203 degrees apart. At the Taipei coordinates Venus moves from house 3 to house 2 when switching from Whole Sign to Equal houses."></picture>
 
