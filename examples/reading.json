@@ -1,0 +1,324 @@
+{
+  "id": "2024-04-09T02:30:00+08:00",
+  "chart": {
+    "ascendant": {
+      "sign": "Aquarius",
+      "longitude": 316.4697
+    },
+    "midheaven": {
+      "sign": "Scorpio",
+      "longitude": 238.7982
+    },
+    "houseSystem": "whole-sign",
+    "orb": 6,
+    "positions": [
+      {
+        "body": "Sun",
+        "sign": "Aries",
+        "longitude": 19.4066,
+        "house": 3,
+        "motion": "direct"
+      },
+      {
+        "body": "Moon",
+        "sign": "Aries",
+        "longitude": 19.4957,
+        "house": 3,
+        "motion": "direct"
+      },
+      {
+        "body": "Mercury",
+        "sign": "Aries",
+        "longitude": 24.7915,
+        "house": 3,
+        "motion": "retrograde"
+      },
+      {
+        "body": "Venus",
+        "sign": "Aries",
+        "longitude": 4.4531,
+        "house": 3,
+        "motion": "direct"
+      },
+      {
+        "body": "Mars",
+        "sign": "Pisces",
+        "longitude": 343.0564,
+        "house": 2,
+        "motion": "direct"
+      },
+      {
+        "body": "Jupiter",
+        "sign": "Taurus",
+        "longitude": 49.0461,
+        "house": 4,
+        "motion": "direct"
+      },
+      {
+        "body": "Saturn",
+        "sign": "Pisces",
+        "longitude": 344.4544,
+        "house": 2,
+        "motion": "direct"
+      },
+      {
+        "body": "Uranus",
+        "sign": "Taurus",
+        "longitude": 51.1713,
+        "house": 4,
+        "motion": "direct"
+      },
+      {
+        "body": "Neptune",
+        "sign": "Pisces",
+        "longitude": 358.1935,
+        "house": 2,
+        "motion": "direct"
+      },
+      {
+        "body": "Pluto",
+        "sign": "Aquarius",
+        "longitude": 301.9673,
+        "house": 1,
+        "motion": "direct"
+      }
+    ],
+    "aspects": [
+      {
+        "bodies": [
+          "Sun",
+          "Moon"
+        ],
+        "type": "conjunction",
+        "separation": 0.0892,
+        "orb": 0.0892
+      },
+      {
+        "bodies": [
+          "Mars",
+          "Saturn"
+        ],
+        "type": "conjunction",
+        "separation": 1.398,
+        "orb": 1.398
+      },
+      {
+        "bodies": [
+          "Jupiter",
+          "Uranus"
+        ],
+        "type": "conjunction",
+        "separation": 2.1252,
+        "orb": 2.1252
+      },
+      {
+        "bodies": [
+          "Venus",
+          "Pluto"
+        ],
+        "type": "sextile",
+        "separation": 62.4858,
+        "orb": 2.4858
+      },
+      {
+        "bodies": [
+          "Neptune",
+          "Pluto"
+        ],
+        "type": "sextile",
+        "separation": 56.2261,
+        "orb": 3.7739
+      },
+      {
+        "bodies": [
+          "Jupiter",
+          "Saturn"
+        ],
+        "type": "sextile",
+        "separation": 64.5917,
+        "orb": 4.5917
+      },
+      {
+        "bodies": [
+          "Moon",
+          "Mercury"
+        ],
+        "type": "conjunction",
+        "separation": 5.2957,
+        "orb": 5.2957
+      },
+      {
+        "bodies": [
+          "Sun",
+          "Mercury"
+        ],
+        "type": "conjunction",
+        "separation": 5.3849,
+        "orb": 5.3849
+      },
+      {
+        "bodies": [
+          "Mars",
+          "Jupiter"
+        ],
+        "type": "sextile",
+        "separation": 65.9898,
+        "orb": 5.9898
+      }
+    ]
+  },
+  "chapters": [
+    {
+      "id": "sun",
+      "title": "太陽｜自己想成為什麼樣的人",
+      "rule": "we.Sun.Aries.h3.direct",
+      "text": "哪件事做成之後，你最想在上面署自己的名？太陽在牡羊座、第3宮。讀這個位置時，可以先用一次行動探路，再從「每天傳遞的消息、學習和短程往來」找例子。做一件能公開示範的小事，看看你希望別人記住哪個選擇。",
+      "refs": [
+        "/positions/0/body",
+        "/positions/0/sign",
+        "/positions/0/house",
+        "/positions/0/motion"
+      ]
+    },
+    {
+      "id": "moon",
+      "title": "月亮｜怎樣才覺得被照顧",
+      "rule": "we.Moon.Aries.h3.direct",
+      "text": "累了一天，你希望別人替你做什麼？月亮在牡羊座、第3宮。讀這個位置時，可以先用一次行動探路，再從「每天傳遞的消息、學習和短程往來」找例子。找一次能自己決定節奏的短休息，比較前後的心情。",
+      "refs": [
+        "/positions/1/body",
+        "/positions/1/sign",
+        "/positions/1/house",
+        "/positions/1/motion"
+      ]
+    },
+    {
+      "id": "mercury",
+      "title": "水星｜說清楚一件事",
+      "rule": "we.Mercury.Aries.h3.retrograde",
+      "text": "你腦中已經明白的事，別人第一次聽得懂嗎？水星在牡羊座、第3宮。讀這個位置時，可以先用一次行動探路，再從「每天傳遞的消息、學習和短程往來」找例子。盤上標為逆行，指當時地心所見的黃經正在減少。先講結論，再讓對方指出還需要哪一個例子。",
+      "refs": [
+        "/positions/2/body",
+        "/positions/2/sign",
+        "/positions/2/house",
+        "/positions/2/motion"
+      ]
+    },
+    {
+      "id": "venus",
+      "title": "金星｜喜歡怎麼表達",
+      "rule": "we.Venus.Aries.h3.direct",
+      "text": "要讓人知道你欣賞他，你會選什麼方式？金星在牡羊座、第3宮。讀這個位置時，可以先用一次行動探路，再從「每天傳遞的消息、學習和短程往來」找例子。主動約一次自己真心期待的見面，再問對方想怎麼安排。",
+      "refs": [
+        "/positions/3/body",
+        "/positions/3/sign",
+        "/positions/3/house",
+        "/positions/3/motion"
+      ]
+    },
+    {
+      "id": "mars",
+      "title": "火星｜怎麼出手、怎麼說不",
+      "rule": "we.Mars.Pisces.h2.direct",
+      "text": "事情拖著沒動時，哪一步由你來做最乾脆？火星在雙魚座、第2宮。讀這個位置時，可以留意話還沒說出口時現場的氣氛，再從「自己的收入、物品和可支配的時間」找例子。想起一次勉強答應的邀約，替下次準備一句說得出口的拒絕。",
+      "refs": [
+        "/positions/4/body",
+        "/positions/4/sign",
+        "/positions/4/house",
+        "/positions/4/motion"
+      ]
+    },
+    {
+      "id": "jupiter",
+      "title": "木星｜什麼值得再學一步",
+      "rule": "we.Jupiter.Taurus.h4.direct",
+      "text": "最近哪一次嘗試，讓你的選擇變多了？木星在金牛座、第4宮。讀這個位置時，可以給自己時間，等到手感穩了再往下做，再從「住處、家人和私下的安排」找例子。找一位能給你具體回饋的人，帶一份做過的東西去請教。",
+      "refs": [
+        "/positions/5/body",
+        "/positions/5/sign",
+        "/positions/5/house",
+        "/positions/5/motion"
+      ]
+    },
+    {
+      "id": "saturn",
+      "title": "土星｜責任要接到哪裡",
+      "rule": "we.Saturn.Pisces.h2.direct",
+      "text": "哪一件事因為你總是接手，大家已經忘了重新分工？土星在雙魚座、第2宮。讀這個位置時，可以留意話還沒說出口時現場的氣氛，再從「自己的收入、物品和可支配的時間」找例子。選一件經常硬撐的事，先說出需要幫忙的具體時間。",
+      "refs": [
+        "/positions/6/body",
+        "/positions/6/sign",
+        "/positions/6/house",
+        "/positions/6/motion"
+      ]
+    },
+    {
+      "id": "uranus",
+      "title": "天王星｜什麼規矩值得試著改",
+      "rule": "we.Uranus.Taurus.h4.direct",
+      "text": "日常有哪個步驟只是一直沿用，卻沒人記得原因？天王星在金牛座、第4宮。讀這個位置時，可以給自己時間，等到手感穩了再往下做，再從「住處、家人和私下的安排」找例子。留下原本的成果和工時，才看得出新方法是否真的省力。",
+      "refs": [
+        "/positions/7/body",
+        "/positions/7/sign",
+        "/positions/7/house",
+        "/positions/7/motion"
+      ]
+    },
+    {
+      "id": "neptune",
+      "title": "海王星｜想像如何落到紙上",
+      "rule": "we.Neptune.Pisces.h2.direct",
+      "text": "哪一個腦中很美的畫面，最需要一點具體形狀？海王星在雙魚座、第2宮。讀這個位置時，可以留意話還沒說出口時現場的氣氛，再從「自己的收入、物品和可支配的時間」找例子。記下一個打動你的畫面，再替它找到一個可觀察的細節。",
+      "refs": [
+        "/positions/8/body",
+        "/positions/8/sign",
+        "/positions/8/house",
+        "/positions/8/motion"
+      ]
+    },
+    {
+      "id": "pluto",
+      "title": "冥王星｜什麼習慣值得重新談",
+      "rule": "we.Pluto.Aquarius.h1.direct",
+      "text": "有些做法早就不合用，為什麼還一直保留？冥王星在水瓶座、第1宮。讀這個位置時，可以暫時跳出大家習慣的分工來想，再從「自己如何出場、如何開始一件事」找例子。問原本的決定是誰做的，也聽聽今天受影響的人怎麼想。",
+      "refs": [
+        "/positions/9/body",
+        "/positions/9/sign",
+        "/positions/9/house",
+        "/positions/9/motion"
+      ]
+    },
+    {
+      "id": "ascendant",
+      "title": "上升｜第一次見面",
+      "rule": "we.ascendant.Aquarius",
+      "text": "走進一個沒人認識你的場合，旁人最先看見哪一面？當時東方地平線與黃道的交點落在水瓶座，黃經為316.4697°。用這個星座讀這一題，可以暫時跳出大家習慣的分工來想。找一位後來熟悉你的朋友，問他初見時注意到哪個動作，再和自己的記憶比一比。",
+      "refs": [
+        "/ascendant/sign",
+        "/ascendant/longitude"
+      ]
+    },
+    {
+      "id": "midheaven",
+      "title": "天頂｜別人怎麼記得你的工作",
+      "rule": "we.midheaven.Scorpio",
+      "text": "想想最近一次交付成果，別人怎麼描述你在其中的角色？當地子午線上的天頂落在天蠍座，黃經為238.7982°。用這個星座讀這一題，可以追問彼此真正捨不得的是什麼。挑一個曾交到別人手上的成果，問使用它的人哪個環節最有幫助。",
+      "refs": [
+        "/midheaven/sign",
+        "/midheaven/longitude"
+      ]
+    },
+    {
+      "id": "aspect",
+      "title": "相位｜全盤最接近精確的一組",
+      "rule": "we.aspect.Sun.conjunction.Moon",
+      "text": "太陽與月亮形成合相，實際夾角約 0.09°，距精確相位約 0.09°。這是五種主要相位中偏差最小的一組。把「自己想成為什麼樣的人」與「怎樣才覺得被照顧」兩章放在一起，適合把兩個題目放進同一個場景，看看什麼時候同時出現。",
+      "refs": [
+        "/aspects/0/bodies",
+        "/aspects/0/type",
+        "/aspects/0/separation",
+        "/aspects/0/orb"
+      ]
+    }
+  ]
+}

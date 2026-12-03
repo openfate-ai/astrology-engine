@@ -1,8 +1,8 @@
 # OpenFate 西洋占星引擎
 
-把一個出生時刻排成熱帶黃道星盤。**10 個天體、5 類主要相位、12 宮**，計算在本機完成。每條相位都附兩個黃經的資料位置，整宮制與等宮制可以在同一張盤上對讀。開放索引另收錄 **4,392 筆**固定時刻樣本。
+從 **1,111,872 個出生時刻**讀西洋占星。每張星盤有 **13 章繁體中文解讀**，十個天體、上升、天頂各有一章，最後看哪兩個天體最接近精確相位。全庫共 **14,454,336 章**，可以查宮位、核對夾角，或下載整年全文。
 
-[English](README.en.md) · [五種相位讀盤課](docs/aspects.md) · [看完整星盤](examples/eclipse.json) · [下載年度索引](data/2024.jsonl.gz) · [OpenFate MCP](https://github.com/openfate-ai/openfate-mcp#tools)
+[讀日食前後的星盤](https://openfate-ai.github.io/astrology-engine/#date=2024-04-09&hour=2&chapter=aspect) · [下載 127 個年度成稿](https://github.com/openfate-ai/astrology-engine/releases/tag/corpus-v1.0.0) · [五種相位讀盤課](docs/aspects.md) · [判讀原始碼](src/readings.cjs) · [English](README.en.md)
 
 <picture>
   <source media="(max-width: 670px)" srcset="docs/chart-small.webp">
@@ -20,13 +20,19 @@
 
 兩種算法使用同一組行星位置，改動的是宮頭。這個時刻取自日食日，範例計算地心日月夾角；台北座標用來求上升與宮位。[星盤原始資料](examples/eclipse.json) · [十二宮頭與逐星對照](examples/houses.json) · [計算方法](docs/method.md)
 
+## 從一章解讀查回星盤
+
+2024 年 4 月 9 日 02:30，以固定 UTC+8 和台北座標排盤，最緊密的一組是太陽合月亮，兩者相距約 0.09°。打開「相位」一章，再展開盤面依據，就能核對天體名稱、實際夾角與偏差。[打開這一章](https://openfate-ai.github.io/astrology-engine/#date=2024-04-09&hour=2&chapter=aspect)
+
+資料涵蓋 **1900-01-31 至 2026-12-03**。每天取二十四個不同時刻，全期固定同一組座標與時制。每行 JSON 都存有 13 章全文、規則和盤面引用。你可以取用一章，也可以改寫公開規則後重製自己的版本。[下載與重製方法](corpus/) · [完整單盤範例](examples/reading.json)
+
 ## 在本機排一張盤
 
 已有 Node.js 20 或更新版本，可以把 SDK 裝進自己的專案。
 
 ```sh
-curl -fLO https://github.com/openfate-ai/astrology-engine/releases/download/v0.1.0/openfate-astrology-engine-0.1.0.tgz
-npm install ./openfate-astrology-engine-0.1.0.tgz
+curl -fLO https://github.com/openfate-ai/astrology-engine/releases/download/v0.2.0/openfate-astrology-engine-0.2.0.tgz
+npm install ./openfate-astrology-engine-0.2.0.tgz
 ```
 
 要查看下方範例與原始資料，可下載整個專案。
@@ -50,6 +56,7 @@ console.log(compareWesternHouses(input).positions.find(p => p.body === 'Venus'))
 
 | 想查什麼 | 入口 |
 | --- | --- |
+| 產生全盤 13 章，核對成稿與盤面 | `readWesternChart(chart)`，MCP 提供 `read_western_chapter` |
 | 日月及水星至冥王星的黃經、黃緯、星座與順逆行 | `calculateWesternChart({ datetime })` |
 | 上升、天頂與十二宮位 | 加入 `latitude`、`longitude`。未提供地點時保留天體位置，宮位留空。 |
 | 合、六合、刑、拱、沖 | `aspects` 列出實際夾角、與精確相位的差及兩個星位的 JSON Pointer。預設容許度 6°。 |
@@ -62,7 +69,7 @@ console.log(compareWesternHouses(input).positions.find(p => p.body === 'Venus'))
 
 公開版使用 Astronomy Engine 2.1.19，時刻須包含 UTC 偏移，採熱帶黃道、日期真黃道座標系。固定同一個 UTC 時刻，改經緯度會影響宮頭，地心行星位置保持一致。[方法與適用範圍](docs/method.md) · [第三方來源](NOTICE.md)
 
-## 4,392 筆樣本怎麼算？
+## 2024 年的精簡索引
 
 2024 年 366 天，每天從 00:30 起取 12 個時刻，固定 UTC+8 與上述台北座標。每行收日月行星的位置與落宮、上升和天頂，以及實際形成的主要相位。[下載 JSON Lines](data/2024.jsonl.gz) · [欄位與署名](data/README.md) · [筆數與 SHA-256](data/manifest.json)
 
