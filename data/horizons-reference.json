@@ -1,0 +1,101 @@
+{
+  "source": "NASA/JPL Horizons, observer 500@399, quantity 31, apparent ecliptic of date",
+  "targets": {
+    "Sun": 10,
+    "Moon": 301,
+    "Mercury": 199,
+    "Venus": 299,
+    "Mars": 499,
+    "Jupiter": 599,
+    "Saturn": 699,
+    "Uranus": 799,
+    "Neptune": 899,
+    "Pluto": 999
+  },
+  "epochs": {
+    "2000-01-01T12:00:00Z": {
+      "Sun": {
+        "longitude": 280.3689092,
+        "latitude": 0.0002381
+      },
+      "Moon": {
+        "longitude": 223.323786,
+        "latitude": 5.1707422
+      },
+      "Mercury": {
+        "longitude": 271.8892699,
+        "latitude": -0.994819
+      },
+      "Venus": {
+        "longitude": 241.5657794,
+        "latitude": 2.0663548
+      },
+      "Mars": {
+        "longitude": 327.9632921,
+        "latitude": -1.0677752
+      },
+      "Jupiter": {
+        "longitude": 25.2530685,
+        "latitude": -1.2621868
+      },
+      "Saturn": {
+        "longitude": 40.3956366,
+        "latitude": -2.4448533
+      },
+      "Uranus": {
+        "longitude": 314.809168,
+        "latitude": -0.658324
+      },
+      "Neptune": {
+        "longitude": 303.1930007,
+        "latitude": 0.2350026
+      },
+      "Pluto": {
+        "longitude": 251.4547644,
+        "latitude": 10.8552605
+      }
+    },
+    "2024-04-08T18:00:00Z": {
+      "Sun": {
+        "longitude": 19.3861885,
+        "latitude": -5.35e-05
+      },
+      "Moon": {
+        "longitude": 19.1832147,
+        "latitude": 0.3292439
+      },
+      "Mercury": {
+        "longitude": 24.8070865,
+        "latitude": 2.8363272
+      },
+      "Venus": {
+        "longitude": 4.427195,
+        "latitude": -1.4965152
+      },
+      "Mars": {
+        "longitude": 343.0401557,
+        "latitude": -1.2446853
+      },
+      "Jupiter": {
+        "longitude": 49.042528,
+        "latitude": -0.8016821
+      },
+      "Saturn": {
+        "longitude": 344.4536677,
+        "latitude": -1.6844014
+      },
+      "Uranus": {
+        "longitude": 51.1703807,
+        "latitude": -0.2705906
+      },
+      "Neptune": {
+        "longitude": 358.1896143,
+        "latitude": -1.2219124
+      },
+      "Pluto": {
+        "longitude": 301.9674783,
+        "latitude": -2.9641103
+      }
+    }
+  }
+}

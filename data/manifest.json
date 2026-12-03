@@ -1,0 +1,28 @@
+{
+  "edition": "2024.1",
+  "profile": "openfate-western-natal/1",
+  "dates": 366,
+  "firstDate": "2024-01-01",
+  "lastDate": "2024-12-31",
+  "hoursPerDay": 12,
+  "rows": 4392,
+  "settings": {
+    "latitude": 25.033,
+    "longitude": 121.5654,
+    "houseSystem": "whole-sign",
+    "orb": 6,
+    "offset": "+08:00",
+    "decimalPlaces": 6
+  },
+  "columns": [
+    "id",
+    "asc",
+    "mc",
+    "positions",
+    "aspects"
+  ],
+  "uncompressedSha256": "48c6850dfa6c171d56179f713296b3629bcb16a08a56b70b8bbc8ae5d43a3f7c",
+  "gzipSha256": "6e702eed8bf4ba3a6b220b4bd9c913d37d3a2eb724c550a21c3b2e2307c11d5b",
+  "gzipBytes": 645498,
+  "license": "CC BY 4.0"
+}

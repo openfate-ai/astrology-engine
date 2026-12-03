@@ -1,0 +1,172 @@
+{
+  "profile": "openfate-western-natal/1",
+  "instant": "2024-04-08T18:00:00.000Z",
+  "angles": {
+    "ascendant": 307.7347386321086,
+    "midheaven": 231.47417551575214,
+    "descendant": 127.73473863210859,
+    "imumCoeli": 51.47417551575211
+  },
+  "wholeSignCusps": [
+    {
+      "house": 1,
+      "longitude": 300
+    },
+    {
+      "house": 2,
+      "longitude": 330
+    },
+    {
+      "house": 3,
+      "longitude": 0
+    },
+    {
+      "house": 4,
+      "longitude": 30
+    },
+    {
+      "house": 5,
+      "longitude": 60
+    },
+    {
+      "house": 6,
+      "longitude": 90
+    },
+    {
+      "house": 7,
+      "longitude": 120
+    },
+    {
+      "house": 8,
+      "longitude": 150
+    },
+    {
+      "house": 9,
+      "longitude": 180
+    },
+    {
+      "house": 10,
+      "longitude": 210
+    },
+    {
+      "house": 11,
+      "longitude": 240
+    },
+    {
+      "house": 12,
+      "longitude": 270
+    }
+  ],
+  "equalCusps": [
+    {
+      "house": 1,
+      "longitude": 307.7347386321086
+    },
+    {
+      "house": 2,
+      "longitude": 337.7347386321086
+    },
+    {
+      "house": 3,
+      "longitude": 7.734738632108588
+    },
+    {
+      "house": 4,
+      "longitude": 37.73473863210859
+    },
+    {
+      "house": 5,
+      "longitude": 67.73473863210859
+    },
+    {
+      "house": 6,
+      "longitude": 97.73473863210859
+    },
+    {
+      "house": 7,
+      "longitude": 127.73473863210859
+    },
+    {
+      "house": 8,
+      "longitude": 157.7347386321086
+    },
+    {
+      "house": 9,
+      "longitude": 187.7347386321086
+    },
+    {
+      "house": 10,
+      "longitude": 217.7347386321086
+    },
+    {
+      "house": 11,
+      "longitude": 247.7347386321086
+    },
+    {
+      "house": 12,
+      "longitude": 277.7347386321086
+    }
+  ],
+  "positions": [
+    {
+      "body": "Sun",
+      "longitude": 19.386169234202555,
+      "wholeSignHouse": 3,
+      "equalHouse": 3
+    },
+    {
+      "body": "Moon",
+      "longitude": 19.183407417781382,
+      "wholeSignHouse": 3,
+      "equalHouse": 3
+    },
+    {
+      "body": "Mercury",
+      "longitude": 24.804845298367695,
+      "wholeSignHouse": 3,
+      "equalHouse": 3
+    },
+    {
+      "body": "Venus",
+      "longitude": 4.427436087322974,
+      "wholeSignHouse": 3,
+      "equalHouse": 2
+    },
+    {
+      "body": "Mars",
+      "longitude": 343.0402106413709,
+      "wholeSignHouse": 2,
+      "equalHouse": 2
+    },
+    {
+      "body": "Jupiter",
+      "longitude": 49.04157185247101,
+      "wholeSignHouse": 4,
+      "equalHouse": 4
+    },
+    {
+      "body": "Saturn",
+      "longitude": 344.45219616504414,
+      "wholeSignHouse": 2,
+      "equalHouse": 2
+    },
+    {
+      "body": "Uranus",
+      "longitude": 51.170277139901884,
+      "wholeSignHouse": 4,
+      "equalHouse": 4
+    },
+    {
+      "body": "Neptune",
+      "longitude": 358.1927736424227,
+      "wholeSignHouse": 2,
+      "equalHouse": 2
+    },
+    {
+      "body": "Pluto",
+      "longitude": 301.9671437120037,
+      "wholeSignHouse": 1,
+      "equalHouse": 12
+    }
+  ]
+}

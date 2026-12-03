@@ -1,0 +1,9 @@
+{
+  "source": "Swiss Ephemeris via @swisseph/node 1.2.2, calculateHouses(jdUT, latitude, longitude, HouseSystem.Equal); degrees",
+  "cases": [
+    {"datetime":"2000-01-01T12:00:00Z","latitude":0,"longitude":0,"ascendant":11.373899604604901,"midheaven":279.61108780028457},
+    {"datetime":"2024-04-08T18:00:00Z","latitude":25.033,"longitude":121.5654,"ascendant":307.7347205897985,"midheaven":231.47415954126888},
+    {"datetime":"2024-06-21T00:00:00Z","latitude":-33.86,"longitude":151.21,"ascendant":137.7078479493456,"midheaven":62.941457573027535},
+    {"datetime":"2024-12-21T00:00:00Z","latitude":70,"longitude":22,"ascendant":190.93798875935073,"midheaven":110.39299596558787}
+  ]
+}
